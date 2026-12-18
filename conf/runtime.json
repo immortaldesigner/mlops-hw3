@@ -1,0 +1,5 @@
+{
+ "model":"q3-4-q5","seed":42,"temperature":0,"planner_tokens":96,"answer_tokens":220,
+ "max_steps":5,"max_parallel":8,"queue_timeout":10,"timeout":55,"http_timeout":3,"attempts":2,
+ "history_pairs":3,"memory_k":3
+}

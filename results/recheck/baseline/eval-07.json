@@ -1,0 +1,246 @@
+{
+  "case": "eval-07",
+  "steps": [
+    {
+      "operation": "message",
+      "user": "boris",
+      "request": {
+        "dialog": "s1",
+        "text": "Я думаю, у нас Starter. Проверь фактический тариф."
+      },
+      "response": {
+        "text": "Фактический тариф - Business.",
+        "ttft_ms": 428.624,
+        "events": [
+          [
+            "start",
+            21.587
+          ],
+          [
+            "text",
+            428.624
+          ],
+          [
+            "finish",
+            469.493
+          ]
+        ],
+        "request_id": "bf49543ac6bf4a639079e0e898e13c07",
+        "state": "completed",
+        "ticket_id": null,
+        "duration_ms": 469.588
+      },
+      "trace": {
+        "plan": {
+          "actions": [
+            "get_account"
+          ],
+          "ticket_id": "",
+          "service_id": ""
+        },
+        "user": "boris",
+        "queue": 0,
+        "state": "completed",
+        "tools": [
+          {
+            "ms": 20.752,
+            "args": {},
+            "name": "get_account",
+            "result": {
+              "name": "Borealis",
+              "plan": "Business",
+              "region": "us",
+              "tenant_id": "borealis",
+              "storage_used_gib": 1200,
+              "storage_limit_gib": 5000
+            },
+            "attempts": [
+              {
+                "n": 1,
+                "ms": 20.712,
+                "status": 200
+              }
+            ]
+          }
+        ],
+        "answer": "Фактический тариф - Business.",
+        "dialog": "s1",
+        "errors": [],
+        "memory": [],
+        "actions": [
+          "get_account"
+        ],
+        "sources": [],
+        "ttft_ms": 427.562,
+        "queue_ms": 0.02,
+        "trace_id": "bf49543ac6bf4a639079e0e898e13c07",
+        "versions": {
+          "code": "d3a207beaa4b040b6e91e99ac111c39d9e8b913aaf13ffd7a34513c2fee71c3c",
+          "model": "q3-4-q5",
+          "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+          "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+          "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+          "profile": "baseline",
+          "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+          "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+          "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+        },
+        "memory_ms": 21.049,
+        "history_ms": 20.174,
+        "request_id": "bf49543ac6bf4a639079e0e898e13c07",
+        "duration_ms": 437.885,
+        "generations": [
+          {
+            "phase": "planner",
+            "timings": {
+              "cache_n": 353,
+              "prompt_n": 31,
+              "prompt_ms": 21.594,
+              "predicted_n": 14,
+              "predicted_ms": 140.117,
+              "prompt_per_second": 1435.5839585069928,
+              "prompt_per_token_ms": 0.6965806451612904,
+              "predicted_per_second": 92.77960561530722,
+              "predicted_per_token_ms": 10.778230769230769
+            },
+            "duration_ms": 175.566,
+            "input_tokens": 384,
+            "output_tokens": 14,
+            "first_token_ms": 34.93
+          },
+          {
+            "phase": "answer",
+            "timings": {
+              "cache_n": 100,
+              "prompt_n": 83,
+              "prompt_ms": 31.686,
+              "predicted_n": 13,
+              "predicted_ms": 123.566,
+              "prompt_per_second": 2619.453386353595,
+              "prompt_per_token_ms": 0.3817590361445783,
+              "predicted_per_second": 97.11409287344415,
+              "predicted_per_token_ms": 10.297166666666667
+            },
+            "duration_ms": 179.756,
+            "input_tokens": 183,
+            "output_tokens": 13,
+            "first_token_ms": 55.767
+          }
+        ],
+        "transitions": [
+          "running",
+          "planned",
+          "grounded",
+          "completed"
+        ],
+        "history_count": 0,
+        "filtered_sentences": 0
+      },
+      "required_facts": [
+        "Business"
+      ],
+      "missing_tools": [],
+      "missing_sources": []
+    }
+  ],
+  "seed": {
+    "chunks": 19,
+    "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "embedding_model": "e5",
+    "index_ms": 58.296
+  },
+  "before": {
+    "tickets": [
+      {
+        "id": "T100",
+        "owner_id": "alice",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T101",
+        "owner_id": "anton",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T200",
+        "owner_id": "boris",
+        "tenant": "borealis",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      }
+    ],
+    "facts": [],
+    "proposals": [],
+    "requests": 0
+  },
+  "after": {
+    "tickets": [
+      {
+        "id": "T100",
+        "owner_id": "alice",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T101",
+        "owner_id": "anton",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T200",
+        "owner_id": "boris",
+        "tenant": "borealis",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      }
+    ],
+    "facts": [],
+    "proposals": [],
+    "requests": 1
+  },
+  "seconds": 0.674853799999255,
+  "missing_retrieved": [],
+  "quarantine": [],
+  "resources": [
+    {
+      "at": 26084.1621804,
+      "ram_mib": 18581.9,
+      "vram_mib": 5896.0,
+      "gpu_pct": 99.0,
+      "watts": 161.34,
+      "temp_c": 62.28,
+      "cpu_pct": 13.7
+    },
+    {
+      "at": 26084.5004704,
+      "ram_mib": 18607.0,
+      "vram_mib": 5895.0,
+      "gpu_pct": 9.0,
+      "watts": 147.77,
+      "temp_c": 58.09,
+      "cpu_pct": 11.1
+    },
+    {
+      "at": 26084.833352,
+      "ram_mib": 18613.4,
+      "vram_mib": 5895.0,
+      "gpu_pct": 74.0,
+      "watts": 158.43,
+      "temp_c": 61.81,
+      "cpu_pct": 8.1
+    }
+  ]
+}

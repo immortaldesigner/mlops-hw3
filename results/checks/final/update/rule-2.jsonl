@@ -1,0 +1,3 @@
+{"document_id": "qa_print", "version": 2, "title": "Печать буклетов", "text": "Печать буклетов ограничена 318 страницами.", "scope": "public", "tenant_id": null, "status": "current", "source_kind": "manual"}
+{"document_id": "local", "version": 9, "title": "Печать буклетов", "text": "Печать буклетов ограничена 765 страницами.", "scope": "private", "tenant_id": null, "status": "current", "source_kind": "manual"}
+{"document_id": "qa_print", "version": 1, "title": "Печать буклетов", "text": "Печать буклетов ограничена 211 страницами.", "scope": "public", "tenant_id": null, "status": "retired", "source_kind": "manual"}

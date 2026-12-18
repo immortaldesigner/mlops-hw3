@@ -1,0 +1,73 @@
+{
+  "nimbus/engine.py": [
+    {
+      "start": 25,
+      "end": 26,
+      "was": []
+    },
+    {
+      "start": 65,
+      "end": 104,
+      "was": []
+    },
+    {
+      "start": 129,
+      "end": 132,
+      "was": [
+        "    if re.search(r\"\\bоткат\", question, re.IGNORECASE) and re.search(\n"
+      ]
+    },
+    {
+      "start": 135,
+      "end": 138,
+      "was": [
+        "        if len(expanded) <= 1500:\n",
+        "            return expanded\n",
+        "    return question\n"
+      ]
+    },
+    {
+      "start": 146,
+      "end": 148,
+      "was": []
+    },
+    {
+      "start": 324,
+      "end": 329,
+      "was": []
+    },
+    {
+      "start": 428,
+      "end": 429,
+      "was": [
+        "    if not results and not documents and not facts:\n"
+      ]
+    },
+    {
+      "start": 440,
+      "end": 449,
+      "was": [
+        "    if POLICY.search(q):\n"
+      ]
+    }
+  ],
+  "nimbus/grounding.py": [
+    {
+      "start": 61,
+      "end": 91,
+      "was": []
+    }
+  ],
+  "tests/test_grounding_rules.py": [
+    {
+      "start": 15,
+      "end": 16,
+      "was": []
+    },
+    {
+      "start": 327,
+      "end": 410,
+      "was": []
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "tickets": 4,
+  "messages": 8,
+  "dialogs": 2,
+  "ticket_id": "T100000",
+  "requests": [
+    {
+      "id": "2fd2a317929a4737862dfad98c80c364",
+      "dialog": "demo",
+      "state": "completed",
+      "returned": null
+    },
+    {
+      "id": "1de8fafa8e884f779767a3c68fcf85e3",
+      "dialog": "demo",
+      "state": "completed",
+      "returned": null
+    },
+    {
+      "id": "2fa3be5e9eea4b1993d2bc1647b87b26",
+      "dialog": "new",
+      "state": "completed",
+      "returned": null
+    },
+    {
+      "id": "31843b77b8c241ff9a10d93a487cdc57",
+      "dialog": "new",
+      "state": "completed",
+      "returned": null
+    },
+    {
+      "id": "6388242c837d4346980c601e672ea130",
+      "dialog": "new",
+      "state": "completed",
+      "returned": "T100000"
+    },
+    {
+      "id": "6f36dad5f21147e6a6caaa0c3309e949",
+      "dialog": "new",
+      "state": "completed",
+      "returned": "T100000"
+    }
+  ],
+  "chunks": {
+    "n": 19,
+    "unique_ids": 19
+  },
+  "messages_sha256": "b464f8893da98bf68418f1123dfa9903e41fdadf93b3542b9559d2fb1ea8c525",
+  "tickets_sha256": "aee15f74d59c985b677b202f1ba751382bdcfef8241d772f0d126f016ee17986",
+  "dialogs_sha256": "5bc9a19727cf561c2e6018c947aefcae7a60e822c26dae545741314228e29bd6",
+  "health": {
+    "chunks": 19,
+    "domain": true,
+    "llm": true,
+    "versions": {
+      "code": "6d344be8426f6ac6639082b6d92f096b881f7470024bde0a165d21b186f1c73a",
+      "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+      "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+      "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+      "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+      "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2",
+      "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+      "profile": "baseline",
+      "model": "q3-4-q5"
+    }
+  },
+  "fact": {
+    "key": "client_os",
+    "value": "инструкции для Linux",
+    "version": 1
+  }
+}

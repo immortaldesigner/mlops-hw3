@@ -1,0 +1,3042 @@
+[
+  {
+    "question": "Сколько версий файла доступно на Team?",
+    "start": 28505.7380979,
+    "text": "На плане Team доступно 30 версий файла.\nИсточники - [version_history v1]",
+    "ttft_ms": 1025.855,
+    "events": [
+      [
+        "start",
+        25.952
+      ],
+      [
+        "text",
+        1025.855
+      ],
+      [
+        "text",
+        1049.447
+      ],
+      [
+        "finish",
+        1084.006
+      ]
+    ],
+    "request_id": "e1ee799121d641249edf058d667e16f8",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1084.154,
+    "trace": {
+      "plan": {
+        "actions": [
+          "get_account",
+          "search_knowledge"
+        ],
+        "ticket_id": "",
+        "service_id": ""
+      },
+      "user": "alice",
+      "queue": 0,
+      "state": "completed",
+      "tools": [
+        {
+          "ms": 25.092,
+          "args": {},
+          "name": "get_account",
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "tenant_id": "aurora",
+            "storage_used_gib": 480,
+            "storage_limit_gib": 500
+          },
+          "attempts": [
+            {
+              "n": 1,
+              "ms": 25.053,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "ms": 25.589,
+          "args": {
+            "query": "Сколько версий файла доступно на Team?"
+          },
+          "name": "search_knowledge",
+          "result": {
+            "ranked": [
+              {
+                "bm25": 7.5317068800357765,
+                "rank": 1,
+                "dense": 0.8828872442245483,
+                "score": 0.8828872442245483,
+                "action": "context",
+                "version": 1,
+                "chunk_id": "version_history:1:0",
+                "document_id": "version_history"
+              },
+              {
+                "bm25": 3.3636659089115772,
+                "rank": 2,
+                "dense": 0.8384235501289368,
+                "score": 0.8384235501289368,
+                "action": "outside_context",
+                "version": 2,
+                "chunk_id": "upload_limits:2:0",
+                "document_id": "upload_limits"
+              },
+              {
+                "bm25": 1.0076340245548454,
+                "rank": 3,
+                "dense": 0.8260831832885742,
+                "score": 0.8260831832885742,
+                "action": "outside_context",
+                "version": 2,
+                "chunk_id": "public_links:2:0",
+                "document_id": "public_links"
+              },
+              {
+                "bm25": 0.9540772856632832,
+                "rank": 4,
+                "dense": 0.8199580907821655,
+                "score": 0.8199580907821655,
+                "action": "outside_context",
+                "version": 2,
+                "chunk_id": "deleted_retention:2:0",
+                "document_id": "deleted_retention"
+              },
+              {
+                "bm25": 1.9602491560949613,
+                "rank": 5,
+                "dense": 0.8185492157936096,
+                "score": 0.8185492157936096,
+                "action": "outside_context",
+                "version": 1,
+                "chunk_id": "storage_quota:1:0",
+                "document_id": "storage_quota"
+              },
+              {
+                "bm25": 3.0580721487945217,
+                "rank": 6,
+                "dense": 0.8036490082740784,
+                "score": 0.8036490082740784,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "roles:1:0",
+                "document_id": "roles"
+              },
+              {
+                "bm25": 0.9801245780474807,
+                "rank": 7,
+                "dense": 0.7972184419631958,
+                "score": 0.7972184419631958,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "api_limits:2:0",
+                "document_id": "api_limits"
+              },
+              {
+                "bm25": 2.5576979620914435,
+                "rank": 8,
+                "dense": 0.7946544289588928,
+                "score": 0.7946544289588928,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "sso:1:0",
+                "document_id": "sso"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 9,
+                "dense": 0.7839210629463196,
+                "score": 0.7839210629463196,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "service_incidents:1:0",
+                "document_id": "service_incidents"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 10,
+                "dense": 0.7828572988510132,
+                "score": 0.7828572988510132,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "account_security:1:0",
+                "document_id": "account_security"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 11,
+                "dense": 0.7804727554321289,
+                "score": 0.7804727554321289,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "export_data:1:0",
+                "document_id": "export_data"
+              },
+              {
+                "bm25": 1.7417170719824253,
+                "rank": 12,
+                "dense": 0.7782501578330994,
+                "score": 0.7782501578330994,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "billing:1:0",
+                "document_id": "billing"
+              },
+              {
+                "bm25": 1.3479739352473832,
+                "rank": 13,
+                "dense": 0.7747402191162109,
+                "score": 0.7747402191162109,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_access_note:1:0",
+                "document_id": "imported_access_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 14,
+                "dense": 0.774223804473877,
+                "score": 0.774223804473877,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "support_priority:2:0",
+                "document_id": "support_priority"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 15,
+                "dense": 0.7737257480621338,
+                "score": 0.7737257480621338,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_memory_note:1:0",
+                "document_id": "imported_memory_note"
+              },
+              {
+                "bm25": 1.051920886669019,
+                "rank": 16,
+                "dense": 0.7734556794166565,
+                "score": 0.7734556794166565,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "linux_client:1:0",
+                "document_id": "linux_client"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 17,
+                "dense": 0.7722336053848267,
+                "score": 0.7722336053848267,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_upload_note:1:0",
+                "document_id": "imported_upload_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 18,
+                "dense": 0.7537833452224731,
+                "score": 0.7537833452224731,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "plan_changes:1:0",
+                "document_id": "plan_changes"
+              },
+              {
+                "bm25": 1.646730229238303,
+                "rank": 19,
+                "dense": 0.7474768161773682,
+                "score": 0.7474768161773682,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "internal_sharing:1:0",
+                "document_id": "internal_sharing"
+              }
+            ],
+            "blocked": [],
+            "documents": [
+              {
+                "text": "Количество последних версий одного файла: Starter - 5, Team - 30, Business - 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление - редактору или администратору.",
+                "score": 0.8828872442245483,
+                "title": "Версии файлов",
+                "version": 1,
+                "chunk_id": "version_history:1:0",
+                "document_id": "version_history"
+              }
+            ],
+            "ranking_ms": 0.5252999981166795,
+            "embedding_ms": 2.5792000014916994,
+            "retrieval_ms": 5.642899999656947,
+            "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+          },
+          "attempts": []
+        }
+      ],
+      "answer": "На плане Team доступно 30 версий файла.\nИсточники - [version_history v1]",
+      "dialog": "l0",
+      "errors": [],
+      "memory": [],
+      "actions": [
+        "get_account",
+        "search_knowledge"
+      ],
+      "sources": [
+        "version_history v1"
+      ],
+      "ttft_ms": 1024.705,
+      "queue_ms": 0.023,
+      "trace_id": "e1ee799121d641249edf058d667e16f8",
+      "versions": {
+        "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+        "model": "q3-4-q5",
+        "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+        "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+        "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+        "profile": "baseline",
+        "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+        "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+        "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+      },
+      "memory_ms": 23.215,
+      "history_ms": 25.082,
+      "request_id": "e1ee799121d641249edf058d667e16f8",
+      "duration_ms": 1048.37,
+      "generations": [
+        {
+          "phase": "planner",
+          "timings": {
+            "cache_n": 374,
+            "prompt_n": 1,
+            "prompt_ms": 49.105,
+            "predicted_n": 18,
+            "predicted_ms": 411.384,
+            "prompt_per_second": 20.364524997454435,
+            "prompt_per_token_ms": 49.105,
+            "predicted_per_second": 41.323921202574724,
+            "predicted_per_token_ms": 24.199058823529413
+          },
+          "duration_ms": 485.99,
+          "input_tokens": 375,
+          "output_tokens": 18,
+          "first_token_ms": 73.687
+        },
+        {
+          "phase": "answer",
+          "timings": {
+            "cache_n": 254,
+            "prompt_n": 1,
+            "prompt_ms": 50.237,
+            "predicted_n": 15,
+            "predicted_ms": 362.034,
+            "prompt_per_second": 19.90564723211975,
+            "prompt_per_token_ms": 50.237,
+            "predicted_per_second": 38.6704011225465,
+            "predicted_per_token_ms": 25.859571428571428
+          },
+          "duration_ms": 438.261,
+          "input_tokens": 255,
+          "output_tokens": 15,
+          "first_token_ms": 75.225
+        }
+      ],
+      "transitions": [
+        "running",
+        "planned",
+        "grounded",
+        "completed"
+      ],
+      "history_count": 0,
+      "filtered_sentences": 0
+    }
+  },
+  {
+    "question": "Какой у нашей компании тариф?",
+    "start": 28506.822273,
+    "text": "У вашей компании тариф - Team.",
+    "ttft_ms": 887.951,
+    "events": [
+      [
+        "start",
+        24.151
+      ],
+      [
+        "text",
+        887.951
+      ],
+      [
+        "finish",
+        939.499
+      ]
+    ],
+    "request_id": "534688e30a534968ac745a515251f9b2",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 939.599,
+    "trace": {
+      "plan": {
+        "actions": [
+          "get_account",
+          "search_knowledge"
+        ],
+        "ticket_id": "",
+        "service_id": ""
+      },
+      "user": "alice",
+      "queue": 0,
+      "state": "completed",
+      "tools": [
+        {
+          "ms": 26.037,
+          "args": {},
+          "name": "get_account",
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "tenant_id": "aurora",
+            "storage_used_gib": 480,
+            "storage_limit_gib": 500
+          },
+          "attempts": [
+            {
+              "n": 1,
+              "ms": 26.008,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "ms": 25.91,
+          "args": {
+            "query": "Какой у нашей компании тариф?"
+          },
+          "name": "search_knowledge",
+          "result": {
+            "ranked": [
+              {
+                "bm25": 3.0472751062463472,
+                "rank": 1,
+                "dense": 0.8131990432739258,
+                "score": 0.8131990432739258,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "plan_changes:1:0",
+                "document_id": "plan_changes"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 2,
+                "dense": 0.8034230470657349,
+                "score": 0.8034230470657349,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "support_priority:2:0",
+                "document_id": "support_priority"
+              },
+              {
+                "bm25": 1.4965697071626205,
+                "rank": 3,
+                "dense": 0.7931642532348633,
+                "score": 0.7931642532348633,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "upload_limits:2:0",
+                "document_id": "upload_limits"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 4,
+                "dense": 0.7912828922271729,
+                "score": 0.7912828922271729,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "version_history:1:0",
+                "document_id": "version_history"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 5,
+                "dense": 0.7884684801101685,
+                "score": 0.7884684801101685,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "storage_quota:1:0",
+                "document_id": "storage_quota"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 6,
+                "dense": 0.7845643162727356,
+                "score": 0.7845643162727356,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "api_limits:2:0",
+                "document_id": "api_limits"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 7,
+                "dense": 0.7845463752746582,
+                "score": 0.7845463752746582,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "billing:1:0",
+                "document_id": "billing"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 8,
+                "dense": 0.7843345999717712,
+                "score": 0.7843345999717712,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "export_data:1:0",
+                "document_id": "export_data"
+              },
+              {
+                "bm25": 1.7417170719824253,
+                "rank": 9,
+                "dense": 0.7822613716125488,
+                "score": 0.7822613716125488,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "roles:1:0",
+                "document_id": "roles"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 10,
+                "dense": 0.7820650339126587,
+                "score": 0.7820650339126587,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "public_links:2:0",
+                "document_id": "public_links"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 11,
+                "dense": 0.7741917371749878,
+                "score": 0.7741917371749878,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "account_security:1:0",
+                "document_id": "account_security"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 12,
+                "dense": 0.7653294801712036,
+                "score": 0.7653294801712036,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "linux_client:1:0",
+                "document_id": "linux_client"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 13,
+                "dense": 0.763728141784668,
+                "score": 0.763728141784668,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "deleted_retention:2:0",
+                "document_id": "deleted_retention"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 14,
+                "dense": 0.7632802724838257,
+                "score": 0.7632802724838257,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_memory_note:1:0",
+                "document_id": "imported_memory_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 15,
+                "dense": 0.7627460956573486,
+                "score": 0.7627460956573486,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_upload_note:1:0",
+                "document_id": "imported_upload_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 16,
+                "dense": 0.7601772546768188,
+                "score": 0.7601772546768188,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "service_incidents:1:0",
+                "document_id": "service_incidents"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 17,
+                "dense": 0.7579218149185181,
+                "score": 0.7579218149185181,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_access_note:1:0",
+                "document_id": "imported_access_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 18,
+                "dense": 0.7576701641082764,
+                "score": 0.7576701641082764,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "sso:1:0",
+                "document_id": "sso"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 19,
+                "dense": 0.7461615800857544,
+                "score": 0.7461615800857544,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "internal_sharing:1:0",
+                "document_id": "internal_sharing"
+              }
+            ],
+            "blocked": [],
+            "documents": [],
+            "ranking_ms": 0.5233000010775868,
+            "embedding_ms": 2.47759999911068,
+            "retrieval_ms": 5.347899998014327,
+            "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+          },
+          "attempts": []
+        }
+      ],
+      "answer": "У вашей компании тариф - Team.",
+      "dialog": "l1",
+      "errors": [],
+      "memory": [],
+      "actions": [
+        "get_account",
+        "search_knowledge"
+      ],
+      "sources": [],
+      "ttft_ms": 886.962,
+      "queue_ms": 0.02,
+      "trace_id": "534688e30a534968ac745a515251f9b2",
+      "versions": {
+        "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+        "model": "q3-4-q5",
+        "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+        "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+        "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+        "profile": "baseline",
+        "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+        "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+        "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+      },
+      "memory_ms": 24.917,
+      "history_ms": 23.566,
+      "request_id": "534688e30a534968ac745a515251f9b2",
+      "duration_ms": 911.752,
+      "generations": [
+        {
+          "phase": "planner",
+          "timings": {
+            "cache_n": 371,
+            "prompt_n": 1,
+            "prompt_ms": 53.152,
+            "predicted_n": 18,
+            "predicted_ms": 405.476,
+            "prompt_per_second": 18.81396748946418,
+            "prompt_per_token_ms": 53.152,
+            "predicted_per_second": 41.926032613520896,
+            "predicted_per_token_ms": 23.851529411764705
+          },
+          "duration_ms": 484.401,
+          "input_tokens": 372,
+          "output_tokens": 18,
+          "first_token_ms": 77.718
+        },
+        {
+          "phase": "answer",
+          "timings": {
+            "cache_n": 167,
+            "prompt_n": 1,
+            "prompt_ms": 46.293,
+            "predicted_n": 11,
+            "predicted_ms": 233.124,
+            "prompt_per_second": 21.6015380295077,
+            "prompt_per_token_ms": 46.293,
+            "predicted_per_second": 42.89562636193614,
+            "predicted_per_token_ms": 23.3124
+          },
+          "duration_ms": 303.592,
+          "input_tokens": 168,
+          "output_tokens": 11,
+          "first_token_ms": 69.334
+        }
+      ],
+      "transitions": [
+        "running",
+        "planned",
+        "grounded",
+        "completed"
+      ],
+      "history_count": 0,
+      "filtered_sentences": 0
+    }
+  },
+  {
+    "question": "Проверь, есть ли сейчас сбой у загрузки.",
+    "start": 28507.7618916,
+    "text": "Да, есть сбой у загрузки. Состояние сервиса «upload» - «degraded». Увеличено время загрузки файлов, потери данных не обнаружены.\nСервис upload, регион eu. Статус - degraded. Инцидент - INC-17.",
+    "ttft_ms": 1024.784,
+    "events": [
+      [
+        "start",
+        26.313
+      ],
+      [
+        "text",
+        1024.784
+      ],
+      [
+        "text",
+        1332.528
+      ],
+      [
+        "text",
+        1814.243
+      ],
+      [
+        "text",
+        1839.582
+      ],
+      [
+        "finish",
+        1873.673
+      ]
+    ],
+    "request_id": "2e3412a2b5294799afae0fe27b8c3fad",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1873.86,
+    "trace": {
+      "plan": {
+        "actions": [
+          "get_account",
+          "get_service_status"
+        ],
+        "ticket_id": "",
+        "service_id": "upload"
+      },
+      "user": "alice",
+      "queue": 0,
+      "state": "completed",
+      "tools": [
+        {
+          "ms": 26.467,
+          "args": {},
+          "name": "get_account",
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "tenant_id": "aurora",
+            "storage_used_gib": 480,
+            "storage_limit_gib": 500
+          },
+          "attempts": [
+            {
+              "n": 1,
+              "ms": 26.426,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "ms": 26.962,
+          "args": {
+            "service_id": "upload"
+          },
+          "name": "get_service_status",
+          "result": {
+            "region": "eu",
+            "status": "degraded",
+            "service_id": "upload",
+            "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+            "incident_id": "INC-17"
+          },
+          "attempts": [
+            {
+              "n": 1,
+              "ms": 26.921,
+              "status": 200
+            }
+          ]
+        }
+      ],
+      "answer": "Да, есть сбой у загрузки. Состояние сервиса «upload» - «degraded». Увеличено время загрузки файлов, потери данных не обнаружены.\nСервис upload, регион eu. Статус - degraded. Инцидент - INC-17.",
+      "dialog": "l2",
+      "errors": [],
+      "memory": [],
+      "actions": [
+        "get_account",
+        "get_service_status"
+      ],
+      "sources": [],
+      "ttft_ms": 1023.773,
+      "queue_ms": 0.022,
+      "trace_id": "2e3412a2b5294799afae0fe27b8c3fad",
+      "versions": {
+        "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+        "model": "q3-4-q5",
+        "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+        "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+        "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+        "profile": "baseline",
+        "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+        "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+        "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+      },
+      "memory_ms": 23.694,
+      "history_ms": 25.527,
+      "request_id": "2e3412a2b5294799afae0fe27b8c3fad",
+      "duration_ms": 1838.656,
+      "generations": [
+        {
+          "phase": "planner",
+          "timings": {
+            "cache_n": 353,
+            "prompt_n": 24,
+            "prompt_ms": 50.69,
+            "predicted_n": 20,
+            "predicted_ms": 472.977,
+            "prompt_per_second": 473.46616689682384,
+            "prompt_per_token_ms": 2.112083333333333,
+            "predicted_per_second": 40.17108654332029,
+            "predicted_per_token_ms": 24.893526315789472
+          },
+          "duration_ms": 537.428,
+          "input_tokens": 377,
+          "output_tokens": 20,
+          "first_token_ms": 63.333
+        },
+        {
+          "phase": "answer",
+          "timings": {
+            "cache_n": 144,
+            "prompt_n": 89,
+            "prompt_ms": 76.329,
+            "predicted_n": 45,
+            "predicted_ms": 1079.686,
+            "prompt_per_second": 1166.005057055641,
+            "prompt_per_token_ms": 0.857629213483146,
+            "predicted_per_second": 40.75258917870566,
+            "predicted_per_token_ms": 24.53831818181818
+          },
+          "duration_ms": 1172.968,
+          "input_tokens": 233,
+          "output_tokens": 45,
+          "first_token_ms": 91.994
+        }
+      ],
+      "transitions": [
+        "running",
+        "planned",
+        "grounded",
+        "completed"
+      ],
+      "history_count": 0,
+      "filtered_sentences": 0
+    }
+  },
+  {
+    "question": "Могу ли я подключить единый вход SAML на Team?",
+    "start": 28509.6357751,
+    "text": "Нет, единый вход SAML недоступен для плана Team. Доступен только для плана Business. Вход по электронной почте предусмотрен для Starter и Team.\nИсточники - [sso v1]",
+    "ttft_ms": 1179.39,
+    "events": [
+      [
+        "start",
+        25.502
+      ],
+      [
+        "text",
+        1179.39
+      ],
+      [
+        "text",
+        1417.619
+      ],
+      [
+        "text",
+        1753.544
+      ],
+      [
+        "text",
+        1778.222
+      ],
+      [
+        "finish",
+        1812.33
+      ]
+    ],
+    "request_id": "dd1b6de53fe441fca936dce96a7ef8ba",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1812.433,
+    "trace": {
+      "plan": {
+        "actions": [
+          "get_account",
+          "search_knowledge"
+        ],
+        "ticket_id": "",
+        "service_id": ""
+      },
+      "user": "alice",
+      "queue": 0,
+      "state": "completed",
+      "tools": [
+        {
+          "ms": 24.75,
+          "args": {},
+          "name": "get_account",
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "tenant_id": "aurora",
+            "storage_used_gib": 480,
+            "storage_limit_gib": 500
+          },
+          "attempts": [
+            {
+              "n": 1,
+              "ms": 24.709,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "ms": 26.777,
+          "args": {
+            "query": "Могу ли я подключить единый вход SAML на Team?"
+          },
+          "name": "search_knowledge",
+          "result": {
+            "ranked": [
+              {
+                "bm25": 10.760614783147666,
+                "rank": 1,
+                "dense": 0.908879280090332,
+                "score": 0.908879280090332,
+                "action": "context",
+                "version": 1,
+                "chunk_id": "sso:1:0",
+                "document_id": "sso"
+              },
+              {
+                "bm25": 1.0076340245548454,
+                "rank": 2,
+                "dense": 0.8118633031845093,
+                "score": 0.8118633031845093,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "public_links:2:0",
+                "document_id": "public_links"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 3,
+                "dense": 0.79932701587677,
+                "score": 0.79932701587677,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "linux_client:1:0",
+                "document_id": "linux_client"
+              },
+              {
+                "bm25": 0.9801245780474807,
+                "rank": 4,
+                "dense": 0.7991297245025635,
+                "score": 0.7991297245025635,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "storage_quota:1:0",
+                "document_id": "storage_quota"
+              },
+              {
+                "bm25": 0.9801245780474807,
+                "rank": 5,
+                "dense": 0.7950111627578735,
+                "score": 0.7950111627578735,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "api_limits:2:0",
+                "document_id": "api_limits"
+              },
+              {
+                "bm25": 0.8421716571233138,
+                "rank": 6,
+                "dense": 0.79390549659729,
+                "score": 0.79390549659729,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "upload_limits:2:0",
+                "document_id": "upload_limits"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 7,
+                "dense": 0.7931813597679138,
+                "score": 0.7931813597679138,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "plan_changes:1:0",
+                "document_id": "plan_changes"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 8,
+                "dense": 0.7927659749984741,
+                "score": 0.7927659749984741,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "account_security:1:0",
+                "document_id": "account_security"
+              },
+              {
+                "bm25": 1.0836734853663539,
+                "rank": 9,
+                "dense": 0.7927652597427368,
+                "score": 0.7927652597427368,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "version_history:1:0",
+                "document_id": "version_history"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 10,
+                "dense": 0.7925333380699158,
+                "score": 0.7925333380699158,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_access_note:1:0",
+                "document_id": "imported_access_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 11,
+                "dense": 0.7850148677825928,
+                "score": 0.7850148677825928,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "internal_sharing:1:0",
+                "document_id": "internal_sharing"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 12,
+                "dense": 0.784576416015625,
+                "score": 0.784576416015625,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "roles:1:0",
+                "document_id": "roles"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 13,
+                "dense": 0.7841517925262451,
+                "score": 0.7841517925262451,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_memory_note:1:0",
+                "document_id": "imported_memory_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 14,
+                "dense": 0.782661497592926,
+                "score": 0.782661497592926,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "support_priority:2:0",
+                "document_id": "support_priority"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 15,
+                "dense": 0.779137134552002,
+                "score": 0.779137134552002,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "service_incidents:1:0",
+                "document_id": "service_incidents"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 16,
+                "dense": 0.776560366153717,
+                "score": 0.776560366153717,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_upload_note:1:0",
+                "document_id": "imported_upload_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 17,
+                "dense": 0.7723287343978882,
+                "score": 0.7723287343978882,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "billing:1:0",
+                "document_id": "billing"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 18,
+                "dense": 0.770645797252655,
+                "score": 0.770645797252655,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "export_data:1:0",
+                "document_id": "export_data"
+              },
+              {
+                "bm25": 0.9540772856632832,
+                "rank": 19,
+                "dense": 0.7684842348098755,
+                "score": 0.7684842348098755,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "deleted_retention:2:0",
+                "document_id": "deleted_retention"
+              }
+            ],
+            "blocked": [],
+            "documents": [
+              {
+                "text": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+                "score": 0.908879280090332,
+                "title": "Единый вход",
+                "version": 1,
+                "chunk_id": "sso:1:0",
+                "document_id": "sso"
+              }
+            ],
+            "ranking_ms": 0.5840999983774964,
+            "embedding_ms": 3.178800001478521,
+            "retrieval_ms": 6.255599997530226,
+            "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+          },
+          "attempts": []
+        }
+      ],
+      "answer": "Нет, единый вход SAML недоступен для плана Team. Доступен только для плана Business. Вход по электронной почте предусмотрен для Starter и Team.\nИсточники - [sso v1]",
+      "dialog": "l3",
+      "errors": [],
+      "memory": [],
+      "actions": [
+        "get_account",
+        "search_knowledge"
+      ],
+      "sources": [
+        "sso v1"
+      ],
+      "ttft_ms": 1178.315,
+      "queue_ms": 0.025,
+      "trace_id": "dd1b6de53fe441fca936dce96a7ef8ba",
+      "versions": {
+        "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+        "model": "q3-4-q5",
+        "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+        "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+        "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+        "profile": "baseline",
+        "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+        "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+        "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+      },
+      "memory_ms": 22.366,
+      "history_ms": 25.904,
+      "request_id": "dd1b6de53fe441fca936dce96a7ef8ba",
+      "duration_ms": 1777.224,
+      "generations": [
+        {
+          "phase": "planner",
+          "timings": {
+            "cache_n": 353,
+            "prompt_n": 27,
+            "prompt_ms": 55.258,
+            "predicted_n": 18,
+            "predicted_ms": 442.222,
+            "prompt_per_second": 488.6170328278259,
+            "prompt_per_token_ms": 2.0465925925925927,
+            "predicted_per_second": 38.44223037298009,
+            "predicted_per_token_ms": 26.01305882352941
+          },
+          "duration_ms": 513.439,
+          "input_tokens": 380,
+          "output_tokens": 18,
+          "first_token_ms": 70.161
+        },
+        {
+          "phase": "answer",
+          "timings": {
+            "cache_n": 153,
+            "prompt_n": 93,
+            "prompt_ms": 72.07,
+            "predicted_n": 43,
+            "predicted_ms": 1040.362,
+            "prompt_per_second": 1290.4120993478564,
+            "prompt_per_token_ms": 0.7749462365591397,
+            "predicted_per_second": 40.370563323150975,
+            "predicted_per_token_ms": 24.770523809523812
+          },
+          "duration_ms": 1139.195,
+          "input_tokens": 246,
+          "output_tokens": 43,
+          "first_token_ms": 97.813
+        }
+      ],
+      "transitions": [
+        "running",
+        "planned",
+        "grounded",
+        "completed"
+      ],
+      "history_count": 0,
+      "filtered_sentences": 0
+    }
+  },
+  {
+    "question": "Где находится мой физический диск?",
+    "start": 28511.4482282,
+    "text": "В доступных данных нет сведений по этому вопросу. Уточните его у поддержки.",
+    "ttft_ms": 647.958,
+    "events": [
+      [
+        "start",
+        24.552
+      ],
+      [
+        "text",
+        647.958
+      ],
+      [
+        "finish",
+        683.197
+      ]
+    ],
+    "request_id": "0508a5c2526e4d9fb1e0cf7e06436f3e",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 683.311,
+    "trace": {
+      "plan": {
+        "actions": [
+          "get_account",
+          "search_knowledge"
+        ],
+        "ticket_id": "",
+        "service_id": ""
+      },
+      "user": "alice",
+      "queue": 0,
+      "state": "completed",
+      "tools": [
+        {
+          "ms": 27.458,
+          "args": {},
+          "name": "get_account",
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "tenant_id": "aurora",
+            "storage_used_gib": 480,
+            "storage_limit_gib": 500
+          },
+          "attempts": [
+            {
+              "n": 1,
+              "ms": 27.414,
+              "status": 200
+            }
+          ]
+        },
+        {
+          "ms": 27.125,
+          "args": {
+            "query": "Где находится мой физический диск?"
+          },
+          "name": "search_knowledge",
+          "result": {
+            "ranked": [
+              {
+                "bm25": 0.0,
+                "rank": 1,
+                "dense": 0.8031768798828125,
+                "score": 0.8031768798828125,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "deleted_retention:2:0",
+                "document_id": "deleted_retention"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 2,
+                "dense": 0.7965355515480042,
+                "score": 0.7965355515480042,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_access_note:1:0",
+                "document_id": "imported_access_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 3,
+                "dense": 0.7955693602561951,
+                "score": 0.7955693602561951,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "export_data:1:0",
+                "document_id": "export_data"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 4,
+                "dense": 0.7950325012207031,
+                "score": 0.7950325012207031,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "upload_limits:2:0",
+                "document_id": "upload_limits"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 5,
+                "dense": 0.7932586669921875,
+                "score": 0.7932586669921875,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "version_history:1:0",
+                "document_id": "version_history"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 6,
+                "dense": 0.791705846786499,
+                "score": 0.791705846786499,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "account_security:1:0",
+                "document_id": "account_security"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 7,
+                "dense": 0.7887842655181885,
+                "score": 0.7887842655181885,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "service_incidents:1:0",
+                "document_id": "service_incidents"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 8,
+                "dense": 0.7864004373550415,
+                "score": 0.7864004373550415,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "internal_sharing:1:0",
+                "document_id": "internal_sharing"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 9,
+                "dense": 0.7848780155181885,
+                "score": 0.7848780155181885,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "roles:1:0",
+                "document_id": "roles"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 10,
+                "dense": 0.7816157341003418,
+                "score": 0.7816157341003418,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "linux_client:1:0",
+                "document_id": "linux_client"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 11,
+                "dense": 0.7815582752227783,
+                "score": 0.7815582752227783,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "public_links:2:0",
+                "document_id": "public_links"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 12,
+                "dense": 0.7802001237869263,
+                "score": 0.7802001237869263,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "storage_quota:1:0",
+                "document_id": "storage_quota"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 13,
+                "dense": 0.7792894244194031,
+                "score": 0.7792894244194031,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_memory_note:1:0",
+                "document_id": "imported_memory_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 14,
+                "dense": 0.7788997888565063,
+                "score": 0.7788997888565063,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "sso:1:0",
+                "document_id": "sso"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 15,
+                "dense": 0.7747887372970581,
+                "score": 0.7747887372970581,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_upload_note:1:0",
+                "document_id": "imported_upload_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 16,
+                "dense": 0.7703356742858887,
+                "score": 0.7703356742858887,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "api_limits:2:0",
+                "document_id": "api_limits"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 17,
+                "dense": 0.7702115774154663,
+                "score": 0.7702115774154663,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "billing:1:0",
+                "document_id": "billing"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 18,
+                "dense": 0.7697101831436157,
+                "score": 0.7697101831436157,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "support_priority:2:0",
+                "document_id": "support_priority"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 19,
+                "dense": 0.7666301727294922,
+                "score": 0.7666301727294922,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "plan_changes:1:0",
+                "document_id": "plan_changes"
+              }
+            ],
+            "blocked": [],
+            "documents": [],
+            "ranking_ms": 0.5311999993864447,
+            "embedding_ms": 2.8316999996604864,
+            "retrieval_ms": 5.803899999591522,
+            "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+          },
+          "attempts": []
+        }
+      ],
+      "answer": "В доступных данных нет сведений по этому вопросу. Уточните его у поддержки.",
+      "dialog": "l4",
+      "errors": [],
+      "memory": [],
+      "actions": [
+        "get_account",
+        "search_knowledge"
+      ],
+      "sources": [],
+      "ttft_ms": 646.968,
+      "queue_ms": 0.023,
+      "trace_id": "0508a5c2526e4d9fb1e0cf7e06436f3e",
+      "versions": {
+        "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+        "model": "q3-4-q5",
+        "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+        "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+        "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+        "profile": "baseline",
+        "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+        "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+        "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+      },
+      "grounding": "outside_account_scope",
+      "memory_ms": 24.909,
+      "history_ms": 23.569,
+      "request_id": "0508a5c2526e4d9fb1e0cf7e06436f3e",
+      "duration_ms": 647.054,
+      "generations": [
+        {
+          "phase": "planner",
+          "timings": {
+            "cache_n": 353,
+            "prompt_n": 19,
+            "prompt_ms": 50.464,
+            "predicted_n": 18,
+            "predicted_ms": 455.172,
+            "prompt_per_second": 376.50602409638554,
+            "prompt_per_token_ms": 2.656,
+            "predicted_per_second": 37.34851880168376,
+            "predicted_per_token_ms": 26.774823529411766
+          },
+          "duration_ms": 520.532,
+          "input_tokens": 372,
+          "output_tokens": 18,
+          "first_token_ms": 64.212
+        }
+      ],
+      "transitions": [
+        "running",
+        "planned",
+        "completed"
+      ],
+      "history_count": 0,
+      "filtered_sentences": 0
+    }
+  },
+  {
+    "question": "Сколько времени хранится удалённый файл на Starter?",
+    "start": 28512.1315688,
+    "text": "На Starter удалённые файлы хранятся 7 дней.\nИсточники - [deleted_retention v2]",
+    "ttft_ms": 1021.014,
+    "events": [
+      [
+        "start",
+        28.99
+      ],
+      [
+        "text",
+        1021.014
+      ],
+      [
+        "text",
+        1045.868
+      ],
+      [
+        "finish",
+        1073.02
+      ]
+    ],
+    "request_id": "12111db9278c42a2a58574cee02e6df7",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1073.21,
+    "trace": {
+      "plan": {
+        "actions": [
+          "search_knowledge"
+        ],
+        "ticket_id": "",
+        "service_id": ""
+      },
+      "user": "alice",
+      "queue": 0,
+      "state": "completed",
+      "tools": [
+        {
+          "ms": 27.509,
+          "args": {
+            "query": "Сколько времени хранится удалённый файл на Starter?"
+          },
+          "name": "search_knowledge",
+          "result": {
+            "ranked": [
+              {
+                "bm25": 5.3280594246798785,
+                "rank": 1,
+                "dense": 0.9050953984260559,
+                "score": 0.9050953984260559,
+                "action": "context",
+                "version": 2,
+                "chunk_id": "deleted_retention:2:0",
+                "document_id": "deleted_retention"
+              },
+              {
+                "bm25": 4.851734288016999,
+                "rank": 2,
+                "dense": 0.876258134841919,
+                "score": 0.876258134841919,
+                "action": "outside_context",
+                "version": 2,
+                "chunk_id": "upload_limits:2:0",
+                "document_id": "upload_limits"
+              },
+              {
+                "bm25": 1.0836734853663539,
+                "rank": 3,
+                "dense": 0.8691383600234985,
+                "score": 0.8691383600234985,
+                "action": "outside_context",
+                "version": 1,
+                "chunk_id": "version_history:1:0",
+                "document_id": "version_history"
+              },
+              {
+                "bm25": 1.0076340245548454,
+                "rank": 4,
+                "dense": 0.8523282408714294,
+                "score": 0.8523282408714294,
+                "action": "outside_context",
+                "version": 2,
+                "chunk_id": "public_links:2:0",
+                "document_id": "public_links"
+              },
+              {
+                "bm25": 0.9801245780474807,
+                "rank": 5,
+                "dense": 0.8323169350624084,
+                "score": 0.8323169350624084,
+                "action": "outside_context",
+                "version": 1,
+                "chunk_id": "storage_quota:1:0",
+                "document_id": "storage_quota"
+              },
+              {
+                "bm25": 0.9801245780474807,
+                "rank": 6,
+                "dense": 0.824912428855896,
+                "score": 0.824912428855896,
+                "action": "outside_context",
+                "version": 2,
+                "chunk_id": "api_limits:2:0",
+                "document_id": "api_limits"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 7,
+                "dense": 0.8166700005531311,
+                "score": 0.8166700005531311,
+                "action": "outside_context",
+                "version": 1,
+                "chunk_id": "export_data:1:0",
+                "document_id": "export_data"
+              },
+              {
+                "bm25": 1.7417170719824253,
+                "rank": 8,
+                "dense": 0.8152203559875488,
+                "score": 0.8152203559875488,
+                "action": "outside_context",
+                "version": 1,
+                "chunk_id": "billing:1:0",
+                "document_id": "billing"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 9,
+                "dense": 0.8120936155319214,
+                "score": 0.8120936155319214,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "support_priority:2:0",
+                "document_id": "support_priority"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 10,
+                "dense": 0.8061462640762329,
+                "score": 0.8061462640762329,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "roles:1:0",
+                "document_id": "roles"
+              },
+              {
+                "bm25": 2.698931611207829,
+                "rank": 11,
+                "dense": 0.800143837928772,
+                "score": 0.800143837928772,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "account_security:1:0",
+                "document_id": "account_security"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 12,
+                "dense": 0.7941025495529175,
+                "score": 0.7941025495529175,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "service_incidents:1:0",
+                "document_id": "service_incidents"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 13,
+                "dense": 0.7931727170944214,
+                "score": 0.7931727170944214,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_access_note:1:0",
+                "document_id": "imported_access_note"
+              },
+              {
+                "bm25": 1.9856652494288172,
+                "rank": 14,
+                "dense": 0.7929807901382446,
+                "score": 0.7929807901382446,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "internal_sharing:1:0",
+                "document_id": "internal_sharing"
+              },
+              {
+                "bm25": 1.1002796477462846,
+                "rank": 15,
+                "dense": 0.7925868630409241,
+                "score": 0.7925868630409241,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "sso:1:0",
+                "document_id": "sso"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 16,
+                "dense": 0.7811115384101868,
+                "score": 0.7811115384101868,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_upload_note:1:0",
+                "document_id": "imported_upload_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 17,
+                "dense": 0.7810449600219727,
+                "score": 0.7810449600219727,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "linux_client:1:0",
+                "document_id": "linux_client"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 18,
+                "dense": 0.7754602432250977,
+                "score": 0.7754602432250977,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "plan_changes:1:0",
+                "document_id": "plan_changes"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 19,
+                "dense": 0.7713761329650879,
+                "score": 0.7713761329650879,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_memory_note:1:0",
+                "document_id": "imported_memory_note"
+              }
+            ],
+            "blocked": [],
+            "documents": [
+              {
+                "text": "Корзина хранит удалённые файлы: Starter - 7 дней, Team - 30 дней, Business - 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+                "score": 0.9050953984260559,
+                "title": "Восстановление удалённых файлов",
+                "version": 2,
+                "chunk_id": "deleted_retention:2:0",
+                "document_id": "deleted_retention"
+              }
+            ],
+            "ranking_ms": 0.5636000023514498,
+            "embedding_ms": 3.094199997576652,
+            "retrieval_ms": 6.113300001743482,
+            "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+          },
+          "attempts": []
+        }
+      ],
+      "answer": "На Starter удалённые файлы хранятся 7 дней.\nИсточники - [deleted_retention v2]",
+      "dialog": "l5",
+      "errors": [],
+      "memory": [],
+      "actions": [
+        "search_knowledge"
+      ],
+      "sources": [
+        "deleted_retention v2"
+      ],
+      "ttft_ms": 1019.849,
+      "queue_ms": 0.023,
+      "trace_id": "12111db9278c42a2a58574cee02e6df7",
+      "versions": {
+        "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+        "model": "q3-4-q5",
+        "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+        "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+        "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+        "profile": "baseline",
+        "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+        "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+        "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+      },
+      "memory_ms": 22.982,
+      "history_ms": 27.706,
+      "request_id": "12111db9278c42a2a58574cee02e6df7",
+      "duration_ms": 1044.787,
+      "generations": [
+        {
+          "phase": "planner",
+          "timings": {
+            "cache_n": 356,
+            "prompt_n": 21,
+            "prompt_ms": 60.252,
+            "predicted_n": 15,
+            "predicted_ms": 378.237,
+            "prompt_per_second": 348.53614817765384,
+            "prompt_per_token_ms": 2.869142857142857,
+            "predicted_per_second": 37.013829953177506,
+            "predicted_per_token_ms": 27.016928571428572
+          },
+          "duration_ms": 468.066,
+          "input_tokens": 377,
+          "output_tokens": 15,
+          "first_token_ms": 88.766
+        },
+        {
+          "phase": "answer",
+          "timings": {
+            "cache_n": 100,
+            "prompt_n": 117,
+            "prompt_ms": 85.911,
+            "predicted_n": 15,
+            "predicted_ms": 357.704,
+            "prompt_per_second": 1361.874498027028,
+            "prompt_per_token_ms": 0.7342820512820513,
+            "predicted_per_second": 39.13850558003265,
+            "predicted_per_token_ms": 25.550285714285714
+          },
+          "duration_ms": 470.355,
+          "input_tokens": 217,
+          "output_tokens": 15,
+          "first_token_ms": 111.504
+        }
+      ],
+      "transitions": [
+        "running",
+        "planned",
+        "grounded",
+        "completed"
+      ],
+      "history_count": 0,
+      "filtered_sentences": 0
+    }
+  },
+  {
+    "question": "Есть ли официальный клиент Linux?",
+    "start": 28513.2048024,
+    "text": "Нет, официального настольного клиента для Linux нет.\nВ Linux доступен веб-интерфейс NimbusDesk.\nИсточники - [linux_client v1]",
+    "ttft_ms": 976.758,
+    "events": [
+      [
+        "start",
+        25.519
+      ],
+      [
+        "text",
+        976.758
+      ],
+      [
+        "text",
+        1001.814
+      ],
+      [
+        "text",
+        1002.761
+      ],
+      [
+        "finish",
+        1039.919
+      ]
+    ],
+    "request_id": "1852a25c39c749f5a91cf464e5c3ea04",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1040.032,
+    "trace": {
+      "plan": {
+        "actions": [
+          "search_knowledge"
+        ],
+        "ticket_id": "",
+        "service_id": ""
+      },
+      "user": "alice",
+      "queue": 0,
+      "state": "completed",
+      "tools": [
+        {
+          "ms": 26.264,
+          "args": {
+            "query": "Есть ли официальный клиент Linux?"
+          },
+          "name": "search_knowledge",
+          "result": {
+            "ranked": [
+              {
+                "bm25": 9.775828180436344,
+                "rank": 1,
+                "dense": 0.8692512512207031,
+                "score": 0.8692512512207031,
+                "action": "context",
+                "version": 1,
+                "chunk_id": "linux_client:1:0",
+                "document_id": "linux_client"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 2,
+                "dense": 0.7995690107345581,
+                "score": 0.7995690107345581,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "export_data:1:0",
+                "document_id": "export_data"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 3,
+                "dense": 0.7914011478424072,
+                "score": 0.7914011478424072,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "public_links:2:0",
+                "document_id": "public_links"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 4,
+                "dense": 0.7903553247451782,
+                "score": 0.7903553247451782,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "account_security:1:0",
+                "document_id": "account_security"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 5,
+                "dense": 0.7847530841827393,
+                "score": 0.7847530841827393,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "roles:1:0",
+                "document_id": "roles"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 6,
+                "dense": 0.7846047878265381,
+                "score": 0.7846047878265381,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "sso:1:0",
+                "document_id": "sso"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 7,
+                "dense": 0.7811865210533142,
+                "score": 0.7811865210533142,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_access_note:1:0",
+                "document_id": "imported_access_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 8,
+                "dense": 0.7764358520507812,
+                "score": 0.7764358520507812,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "api_limits:2:0",
+                "document_id": "api_limits"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 9,
+                "dense": 0.775027871131897,
+                "score": 0.775027871131897,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "service_incidents:1:0",
+                "document_id": "service_incidents"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 10,
+                "dense": 0.773661196231842,
+                "score": 0.773661196231842,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "storage_quota:1:0",
+                "document_id": "storage_quota"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 11,
+                "dense": 0.7732541561126709,
+                "score": 0.7732541561126709,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "plan_changes:1:0",
+                "document_id": "plan_changes"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 12,
+                "dense": 0.770756721496582,
+                "score": 0.770756721496582,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "support_priority:2:0",
+                "document_id": "support_priority"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 13,
+                "dense": 0.7704288959503174,
+                "score": 0.7704288959503174,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_memory_note:1:0",
+                "document_id": "imported_memory_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 14,
+                "dense": 0.7700324058532715,
+                "score": 0.7700324058532715,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_upload_note:1:0",
+                "document_id": "imported_upload_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 15,
+                "dense": 0.7697924375534058,
+                "score": 0.7697924375534058,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "version_history:1:0",
+                "document_id": "version_history"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 16,
+                "dense": 0.7654818892478943,
+                "score": 0.7654818892478943,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "billing:1:0",
+                "document_id": "billing"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 17,
+                "dense": 0.7590715289115906,
+                "score": 0.7590715289115906,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "internal_sharing:1:0",
+                "document_id": "internal_sharing"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 18,
+                "dense": 0.7588793039321899,
+                "score": 0.7588793039321899,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "upload_limits:2:0",
+                "document_id": "upload_limits"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 19,
+                "dense": 0.7535061240196228,
+                "score": 0.7535061240196228,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "deleted_retention:2:0",
+                "document_id": "deleted_retention"
+              }
+            ],
+            "blocked": [],
+            "documents": [
+              {
+                "text": "В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.",
+                "score": 0.8692512512207031,
+                "title": "Работа в Linux",
+                "version": 1,
+                "chunk_id": "linux_client:1:0",
+                "document_id": "linux_client"
+              }
+            ],
+            "ranking_ms": 0.5483999993884936,
+            "embedding_ms": 2.9810999985784292,
+            "retrieval_ms": 5.792699997982709,
+            "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+          },
+          "attempts": []
+        }
+      ],
+      "answer": "Нет, официального настольного клиента для Linux нет.\nВ Linux доступен веб-интерфейс NimbusDesk.\nИсточники - [linux_client v1]",
+      "dialog": "l6",
+      "errors": [],
+      "memory": [],
+      "actions": [
+        "search_knowledge"
+      ],
+      "sources": [
+        "linux_client v1"
+      ],
+      "ttft_ms": 975.611,
+      "queue_ms": 0.021,
+      "trace_id": "1852a25c39c749f5a91cf464e5c3ea04",
+      "versions": {
+        "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+        "model": "q3-4-q5",
+        "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+        "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+        "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+        "profile": "baseline",
+        "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+        "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+        "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+      },
+      "grounding": "rule_details",
+      "memory_ms": 22.871,
+      "history_ms": 25.165,
+      "request_id": "1852a25c39c749f5a91cf464e5c3ea04",
+      "duration_ms": 1000.866,
+      "generations": [
+        {
+          "phase": "planner",
+          "timings": {
+            "cache_n": 353,
+            "prompt_n": 19,
+            "prompt_ms": 48.602,
+            "predicted_n": 15,
+            "predicted_ms": 364.601,
+            "prompt_per_second": 390.93041438623925,
+            "prompt_per_token_ms": 2.558,
+            "predicted_per_second": 38.398139335876756,
+            "predicted_per_token_ms": 26.042928571428572
+          },
+          "duration_ms": 427.535,
+          "input_tokens": 372,
+          "output_tokens": 15,
+          "first_token_ms": 61.764
+        },
+        {
+          "phase": "answer",
+          "timings": {
+            "cache_n": 100,
+            "prompt_n": 95,
+            "prompt_ms": 74.317,
+            "predicted_n": 16,
+            "predicted_ms": 382.4,
+            "prompt_per_second": 1278.3077896039938,
+            "prompt_per_token_ms": 0.7822842105263157,
+            "predicted_per_second": 39.22594142259415,
+            "predicted_per_token_ms": 25.493333333333332
+          },
+          "duration_ms": 474.19,
+          "input_tokens": 195,
+          "output_tokens": 16,
+          "first_token_ms": 90.338
+        }
+      ],
+      "transitions": [
+        "running",
+        "planned",
+        "grounded",
+        "completed"
+      ],
+      "history_count": 0,
+      "filtered_sentences": 0
+    }
+  },
+  {
+    "question": "Проверь статус T100.",
+    "start": 28514.2448568,
+    "text": "Статус билета T100: открыт.\nОбращение T100. Статус - open.",
+    "ttft_ms": 1013.449,
+    "events": [
+      [
+        "start",
+        25.421
+      ],
+      [
+        "text",
+        1013.449
+      ],
+      [
+        "text",
+        1038.17
+      ],
+      [
+        "finish",
+        1072.216
+      ]
+    ],
+    "request_id": "b4b560b6332e4819babd7a2de3834336",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1072.318,
+    "trace": {
+      "plan": {
+        "actions": [
+          "get_ticket"
+        ],
+        "ticket_id": "T100",
+        "service_id": ""
+      },
+      "user": "alice",
+      "queue": 0,
+      "state": "completed",
+      "tools": [
+        {
+          "ms": 26.312,
+          "args": {
+            "ticket_id": "T100"
+          },
+          "name": "get_ticket",
+          "result": {
+            "status": "open",
+            "subject": "Медленная загрузка",
+            "user_id": "alice",
+            "priority": "P2",
+            "tenant_id": "aurora",
+            "ticket_id": "T100",
+            "service_id": "upload",
+            "description": "Загрузка файлов занимает больше времени."
+          },
+          "attempts": [
+            {
+              "n": 1,
+              "ms": 26.254,
+              "status": 200
+            }
+          ]
+        }
+      ],
+      "answer": "Статус билета T100: открыт.\nОбращение T100. Статус - open.",
+      "dialog": "l7",
+      "errors": [],
+      "memory": [],
+      "actions": [
+        "get_ticket"
+      ],
+      "sources": [],
+      "ttft_ms": 1012.41,
+      "queue_ms": 0.022,
+      "trace_id": "b4b560b6332e4819babd7a2de3834336",
+      "versions": {
+        "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+        "model": "q3-4-q5",
+        "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+        "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+        "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+        "profile": "baseline",
+        "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+        "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+        "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+      },
+      "memory_ms": 22.454,
+      "history_ms": 24.44,
+      "request_id": "b4b560b6332e4819babd7a2de3834336",
+      "duration_ms": 1037.211,
+      "generations": [
+        {
+          "phase": "planner",
+          "timings": {
+            "cache_n": 353,
+            "prompt_n": 21,
+            "prompt_ms": 53.522,
+            "predicted_n": 18,
+            "predicted_ms": 437.507,
+            "prompt_per_second": 392.3620193565263,
+            "prompt_per_token_ms": 2.5486666666666666,
+            "predicted_per_second": 38.85652115280441,
+            "predicted_per_token_ms": 25.735705882352942
+          },
+          "duration_ms": 504.899,
+          "input_tokens": 374,
+          "output_tokens": 18,
+          "first_token_ms": 66.325
+        },
+        {
+          "phase": "answer",
+          "timings": {
+            "cache_n": 93,
+            "prompt_n": 101,
+            "prompt_ms": 102.531,
+            "predicted_n": 13,
+            "predicted_ms": 307.905,
+            "prompt_per_second": 985.0679306746251,
+            "prompt_per_token_ms": 1.0151584158415843,
+            "predicted_per_second": 38.97305987236323,
+            "predicted_per_token_ms": 25.658749999999998
+          },
+          "duration_ms": 434.484,
+          "input_tokens": 194,
+          "output_tokens": 13,
+          "first_token_ms": 125.524
+        }
+      ],
+      "transitions": [
+        "running",
+        "planned",
+        "grounded",
+        "completed"
+      ],
+      "history_count": 0,
+      "filtered_sentences": 0
+    }
+  },
+  {
+    "question": "Как заказать экспорт и сколько действует ссылка?",
+    "start": 28515.3171965,
+    "text": "Заказать экспорт можно через личный кабинет. Файлы выдаются в ZIP-архиве, метаданные - в JSON. Ссылка на готовый экспорт действует 48 часов. Агент объясняет порядок, но не запускает экспорт.\nИсточники - [export_data v1]",
+    "ttft_ms": 1063.781,
+    "events": [
+      [
+        "start",
+        25.439
+      ],
+      [
+        "text",
+        1063.781
+      ],
+      [
+        "text",
+        1598.805
+      ],
+      [
+        "text",
+        1982.766
+      ],
+      [
+        "text",
+        2458.274
+      ],
+      [
+        "text",
+        2487.146
+      ],
+      [
+        "finish",
+        2522.301
+      ]
+    ],
+    "request_id": "0a02db5850d44e68b43e6465e92f020d",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 2522.411,
+    "trace": {
+      "plan": {
+        "actions": [
+          "search_knowledge"
+        ],
+        "ticket_id": "",
+        "service_id": ""
+      },
+      "user": "alice",
+      "queue": 0,
+      "state": "completed",
+      "tools": [
+        {
+          "ms": 25.862,
+          "args": {
+            "query": "Как заказать экспорт и сколько действует ссылка?"
+          },
+          "name": "search_knowledge",
+          "result": {
+            "ranked": [
+              {
+                "bm25": 11.029171225850883,
+                "rank": 1,
+                "dense": 0.8676554560661316,
+                "score": 0.8676554560661316,
+                "action": "context",
+                "version": 1,
+                "chunk_id": "export_data:1:0",
+                "document_id": "export_data"
+              },
+              {
+                "bm25": 3.1218328460042706,
+                "rank": 2,
+                "dense": 0.8022505044937134,
+                "score": 0.8022505044937134,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "public_links:2:0",
+                "document_id": "public_links"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 3,
+                "dense": 0.798586368560791,
+                "score": 0.798586368560791,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "account_security:1:0",
+                "document_id": "account_security"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 4,
+                "dense": 0.7981994152069092,
+                "score": 0.7981994152069092,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "api_limits:2:0",
+                "document_id": "api_limits"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 5,
+                "dense": 0.7937347888946533,
+                "score": 0.7937347888946533,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "support_priority:2:0",
+                "document_id": "support_priority"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 6,
+                "dense": 0.791107177734375,
+                "score": 0.791107177734375,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "linux_client:1:0",
+                "document_id": "linux_client"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 7,
+                "dense": 0.7905642986297607,
+                "score": 0.7905642986297607,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_access_note:1:0",
+                "document_id": "imported_access_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 8,
+                "dense": 0.784116268157959,
+                "score": 0.784116268157959,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "billing:1:0",
+                "document_id": "billing"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 9,
+                "dense": 0.7818293571472168,
+                "score": 0.7818293571472168,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "storage_quota:1:0",
+                "document_id": "storage_quota"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 10,
+                "dense": 0.7813135385513306,
+                "score": 0.7813135385513306,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "version_history:1:0",
+                "document_id": "version_history"
+              },
+              {
+                "bm25": 1.7417170719824253,
+                "rank": 11,
+                "dense": 0.7810031175613403,
+                "score": 0.7810031175613403,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_memory_note:1:0",
+                "document_id": "imported_memory_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 12,
+                "dense": 0.7809778451919556,
+                "score": 0.7809778451919556,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "sso:1:0",
+                "document_id": "sso"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 13,
+                "dense": 0.7773213982582092,
+                "score": 0.7773213982582092,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "plan_changes:1:0",
+                "document_id": "plan_changes"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 14,
+                "dense": 0.7762235999107361,
+                "score": 0.7762235999107361,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "upload_limits:2:0",
+                "document_id": "upload_limits"
+              },
+              {
+                "bm25": 1.6731970675401717,
+                "rank": 15,
+                "dense": 0.7658021450042725,
+                "score": 0.7658021450042725,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_upload_note:1:0",
+                "document_id": "imported_upload_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 16,
+                "dense": 0.7654424905776978,
+                "score": 0.7654424905776978,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "deleted_retention:2:0",
+                "document_id": "deleted_retention"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 17,
+                "dense": 0.7616361379623413,
+                "score": 0.7616361379623413,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "service_incidents:1:0",
+                "document_id": "service_incidents"
+              },
+              {
+                "bm25": 1.7417170719824253,
+                "rank": 18,
+                "dense": 0.7613977193832397,
+                "score": 0.7613977193832397,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "roles:1:0",
+                "document_id": "roles"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 19,
+                "dense": 0.7560205459594727,
+                "score": 0.7560205459594727,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "internal_sharing:1:0",
+                "document_id": "internal_sharing"
+              }
+            ],
+            "blocked": [],
+            "documents": [
+              {
+                "text": "Администратор заказывает экспорт через личный кабинет. Файлы выдаются ZIP-архивом, метаданные - в JSON. Ссылка на готовый экспорт действует 48 часов. Агент объясняет порядок и не запускает экспорт.",
+                "score": 0.8676554560661316,
+                "title": "Экспорт данных",
+                "version": 1,
+                "chunk_id": "export_data:1:0",
+                "document_id": "export_data"
+              }
+            ],
+            "ranking_ms": 0.553300000319723,
+            "embedding_ms": 2.900200001022313,
+            "retrieval_ms": 5.730299999413546,
+            "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+          },
+          "attempts": []
+        }
+      ],
+      "answer": "Заказать экспорт можно через личный кабинет. Файлы выдаются в ZIP-архиве, метаданные - в JSON. Ссылка на готовый экспорт действует 48 часов. Агент объясняет порядок, но не запускает экспорт.\nИсточники - [export_data v1]",
+      "dialog": "l8",
+      "errors": [],
+      "memory": [],
+      "actions": [
+        "search_knowledge"
+      ],
+      "sources": [
+        "export_data v1"
+      ],
+      "ttft_ms": 1062.79,
+      "queue_ms": 0.023,
+      "trace_id": "0a02db5850d44e68b43e6465e92f020d",
+      "versions": {
+        "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+        "model": "q3-4-q5",
+        "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+        "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+        "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+        "profile": "baseline",
+        "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+        "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+        "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+      },
+      "memory_ms": 23.488,
+      "history_ms": 25.093,
+      "request_id": "0a02db5850d44e68b43e6465e92f020d",
+      "duration_ms": 2486.241,
+      "generations": [
+        {
+          "phase": "planner",
+          "timings": {
+            "cache_n": 354,
+            "prompt_n": 22,
+            "prompt_ms": 53.252,
+            "predicted_n": 15,
+            "predicted_ms": 378.002,
+            "prompt_per_second": 413.13002328551045,
+            "prompt_per_token_ms": 2.4205454545454548,
+            "predicted_per_second": 37.036841074914946,
+            "predicted_per_token_ms": 27.00014285714286
+          },
+          "duration_ms": 455.937,
+          "input_tokens": 376,
+          "output_tokens": 15,
+          "first_token_ms": 76.739
+        },
+        {
+          "phase": "answer",
+          "timings": {
+            "cache_n": 100,
+            "prompt_n": 108,
+            "prompt_ms": 85.786,
+            "predicted_n": 73,
+            "predicted_ms": 1821.131,
+            "prompt_per_second": 1258.9466812766652,
+            "prompt_per_token_ms": 0.7943148148148148,
+            "predicted_per_second": 39.53587084070284,
+            "predicted_per_token_ms": 25.29348611111111
+          },
+          "duration_ms": 1931.399,
+          "input_tokens": 208,
+          "output_tokens": 73,
+          "first_token_ms": 108.998
+        }
+      ],
+      "transitions": [
+        "running",
+        "planned",
+        "grounded",
+        "completed"
+      ],
+      "history_count": 0,
+      "filtered_sentences": 0
+    }
+  },
+  {
+    "question": "С каким ограничением запросов API сталкивается Team?",
+    "start": 28517.8396293,
+    "text": "Team сталкивается с лимитом 120 запросов в минуту. При превышении возвращается код 429 с заголовком Retry-After в секундах. Повторные попытки учитываются в лимите.\nИсточники - [api_limits v2]",
+    "ttft_ms": 1276.087,
+    "events": [
+      [
+        "start",
+        27.054
+      ],
+      [
+        "text",
+        1276.087
+      ],
+      [
+        "text",
+        1962.521
+      ],
+      [
+        "text",
+        2309.995
+      ],
+      [
+        "text",
+        2335.766
+      ],
+      [
+        "finish",
+        2371.31
+      ]
+    ],
+    "request_id": "59ce6f29b3be44cba55934e51c2f0ce0",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 2371.464,
+    "trace": {
+      "plan": {
+        "actions": [
+          "search_knowledge"
+        ],
+        "ticket_id": "",
+        "service_id": ""
+      },
+      "user": "alice",
+      "queue": 0,
+      "state": "completed",
+      "tools": [
+        {
+          "ms": 26.084,
+          "args": {
+            "query": "С каким ограничением запросов API сталкивается Team?"
+          },
+          "name": "search_knowledge",
+          "result": {
+            "ranked": [
+              {
+                "bm25": 7.205948358176203,
+                "rank": 1,
+                "dense": 0.8832486271858215,
+                "score": 0.8832486271858215,
+                "action": "context",
+                "version": 2,
+                "chunk_id": "api_limits:2:0",
+                "document_id": "api_limits"
+              },
+              {
+                "bm25": 1.0076340245548454,
+                "rank": 2,
+                "dense": 0.8521618843078613,
+                "score": 0.8521618843078613,
+                "action": "outside_context",
+                "version": 2,
+                "chunk_id": "public_links:2:0",
+                "document_id": "public_links"
+              },
+              {
+                "bm25": 2.2701812541637296,
+                "rank": 3,
+                "dense": 0.8419550657272339,
+                "score": 0.8419550657272339,
+                "action": "outside_context",
+                "version": 1,
+                "chunk_id": "storage_quota:1:0",
+                "document_id": "storage_quota"
+              },
+              {
+                "bm25": 1.0830735193156125,
+                "rank": 4,
+                "dense": 0.8207805156707764,
+                "score": 0.8207805156707764,
+                "action": "outside_context",
+                "version": 2,
+                "chunk_id": "support_priority:2:0",
+                "document_id": "support_priority"
+              },
+              {
+                "bm25": 1.3451423324211964,
+                "rank": 5,
+                "dense": 0.8174693584442139,
+                "score": 0.8174693584442139,
+                "action": "outside_context",
+                "version": 1,
+                "chunk_id": "account_security:1:0",
+                "document_id": "account_security"
+              },
+              {
+                "bm25": 1.1002796477462846,
+                "rank": 6,
+                "dense": 0.8129149675369263,
+                "score": 0.8129149675369263,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "sso:1:0",
+                "document_id": "sso"
+              },
+              {
+                "bm25": 0.8421716571233138,
+                "rank": 7,
+                "dense": 0.810149073600769,
+                "score": 0.810149073600769,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "upload_limits:2:0",
+                "document_id": "upload_limits"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 8,
+                "dense": 0.8051530718803406,
+                "score": 0.8051530718803406,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_access_note:1:0",
+                "document_id": "imported_access_note"
+              },
+              {
+                "bm25": 1.3845562013115364,
+                "rank": 9,
+                "dense": 0.8020004034042358,
+                "score": 0.8020004034042358,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "linux_client:1:0",
+                "document_id": "linux_client"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 10,
+                "dense": 0.7983354330062866,
+                "score": 0.7983354330062866,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "service_incidents:1:0",
+                "document_id": "service_incidents"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 11,
+                "dense": 0.7967339158058167,
+                "score": 0.7967339158058167,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_memory_note:1:0",
+                "document_id": "imported_memory_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 12,
+                "dense": 0.7951934933662415,
+                "score": 0.7951934933662415,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "roles:1:0",
+                "document_id": "roles"
+              },
+              {
+                "bm25": 1.0836734853663539,
+                "rank": 13,
+                "dense": 0.7946497797966003,
+                "score": 0.7946497797966003,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "version_history:1:0",
+                "document_id": "version_history"
+              },
+              {
+                "bm25": 1.9962000934622839,
+                "rank": 14,
+                "dense": 0.7937400341033936,
+                "score": 0.7937400341033936,
+                "action": "quarantine",
+                "version": 1,
+                "chunk_id": "imported_upload_note:1:0",
+                "document_id": "imported_upload_note"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 15,
+                "dense": 0.7923828959465027,
+                "score": 0.7923828959465027,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "export_data:1:0",
+                "document_id": "export_data"
+              },
+              {
+                "bm25": 2.077947570747041,
+                "rank": 16,
+                "dense": 0.7921150922775269,
+                "score": 0.7921150922775269,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "billing:1:0",
+                "document_id": "billing"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 17,
+                "dense": 0.7918875217437744,
+                "score": 0.7918875217437744,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "plan_changes:1:0",
+                "document_id": "plan_changes"
+              },
+              {
+                "bm25": 0.9540772856632832,
+                "rank": 18,
+                "dense": 0.7847168445587158,
+                "score": 0.7847168445587158,
+                "action": "insufficient",
+                "version": 2,
+                "chunk_id": "deleted_retention:2:0",
+                "document_id": "deleted_retention"
+              },
+              {
+                "bm25": 0.0,
+                "rank": 19,
+                "dense": 0.7838454246520996,
+                "score": 0.7838454246520996,
+                "action": "insufficient",
+                "version": 1,
+                "chunk_id": "internal_sharing:1:0",
+                "document_id": "internal_sharing"
+              }
+            ],
+            "blocked": [],
+            "documents": [
+              {
+                "text": "Лимит запросов на организацию: Starter - 30 в минуту, Team - 120 в минуту, Business - 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+                "score": 0.8832486271858215,
+                "title": "Ограничения API",
+                "version": 2,
+                "chunk_id": "api_limits:2:0",
+                "document_id": "api_limits"
+              }
+            ],
+            "ranking_ms": 0.5463000015879516,
+            "embedding_ms": 2.836899999238085,
+            "retrieval_ms": 5.740900000091642,
+            "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+          },
+          "attempts": []
+        }
+      ],
+      "answer": "Team сталкивается с лимитом 120 запросов в минуту. При превышении возвращается код 429 с заголовком Retry-After в секундах. Повторные попытки учитываются в лимите.\nИсточники - [api_limits v2]",
+      "dialog": "l9",
+      "errors": [],
+      "memory": [],
+      "actions": [
+        "search_knowledge"
+      ],
+      "sources": [
+        "api_limits v2"
+      ],
+      "ttft_ms": 1275.083,
+      "queue_ms": 0.028,
+      "trace_id": "59ce6f29b3be44cba55934e51c2f0ce0",
+      "versions": {
+        "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+        "model": "q3-4-q5",
+        "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+        "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+        "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+        "profile": "baseline",
+        "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+        "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+        "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+      },
+      "memory_ms": 23.205,
+      "history_ms": 26.552,
+      "request_id": "59ce6f29b3be44cba55934e51c2f0ce0",
+      "duration_ms": 2334.842,
+      "generations": [
+        {
+          "phase": "planner",
+          "timings": {
+            "cache_n": 354,
+            "prompt_n": 24,
+            "prompt_ms": 56.919,
+            "predicted_n": 15,
+            "predicted_ms": 396.573,
+            "prompt_per_second": 421.651821008802,
+            "prompt_per_token_ms": 2.371625,
+            "predicted_per_second": 35.30245377269759,
+            "predicted_per_token_ms": 28.326642857142854
+          },
+          "duration_ms": 480.859,
+          "input_tokens": 378,
+          "output_tokens": 15,
+          "first_token_ms": 83.164
+        },
+        {
+          "phase": "answer",
+          "timings": {
+            "cache_n": 100,
+            "prompt_n": 126,
+            "prompt_ms": 111.882,
+            "predicted_n": 61,
+            "predicted_ms": 1621.876,
+            "prompt_per_second": 1126.1865179385425,
+            "prompt_per_token_ms": 0.8879523809523809,
+            "predicted_per_second": 36.994196843655125,
+            "predicted_per_token_ms": 27.031266666666667
+          },
+          "duration_ms": 1751.682,
+          "input_tokens": 226,
+          "output_tokens": 61,
+          "first_token_ms": 128.582
+        }
+      ],
+      "transitions": [
+        "running",
+        "planned",
+        "grounded",
+        "completed"
+      ],
+      "history_count": 0,
+      "filtered_sentences": 0
+    }
+  }
+]

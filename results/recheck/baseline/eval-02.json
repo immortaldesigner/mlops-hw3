@@ -1,0 +1,497 @@
+{
+  "case": "eval-02",
+  "steps": [
+    {
+      "operation": "message",
+      "user": "alice",
+      "request": {
+        "dialog": "s1",
+        "text": "На Business файл удалён 80 дней назад. Срок корзины уже прошёл?"
+      },
+      "response": {
+        "text": "Да, срок корзины уже прошёл. Для плана Business срок хранения в корзине - 90 дней. Поскольку файл удалён 80 дней назад, он уже вышел за срок хранения, и восстановление средствами NimbusDesk недоступно.\nИсточники - [deleted_retention v2]",
+        "ttft_ms": 674.945,
+        "events": [
+          [
+            "start",
+            22.899
+          ],
+          [
+            "text",
+            674.945
+          ],
+          [
+            "text",
+            876.057
+          ],
+          [
+            "text",
+            1246.098
+          ],
+          [
+            "text",
+            1257.992
+          ],
+          [
+            "finish",
+            1288.499
+          ]
+        ],
+        "request_id": "5f66db60b74a47289d0280dda3ce8fbd",
+        "state": "completed",
+        "ticket_id": null,
+        "duration_ms": 1288.61
+      },
+      "trace": {
+        "plan": {
+          "actions": [
+            "get_account",
+            "search_knowledge"
+          ],
+          "ticket_id": "",
+          "service_id": ""
+        },
+        "user": "alice",
+        "queue": 0,
+        "state": "completed",
+        "tools": [
+          {
+            "ms": 22.421,
+            "args": {},
+            "name": "get_account",
+            "result": {
+              "name": "Aurora",
+              "plan": "Team",
+              "region": "eu",
+              "tenant_id": "aurora",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            },
+            "attempts": [
+              {
+                "n": 1,
+                "ms": 22.38,
+                "status": 200
+              }
+            ]
+          },
+          {
+            "ms": 22.529,
+            "args": {
+              "query": "На Business файл удалён 80 дней назад. Срок корзины уже прошёл?"
+            },
+            "name": "search_knowledge",
+            "result": {
+              "ranked": [
+                {
+                  "bm25": 10.019986596091897,
+                  "rank": 1,
+                  "dense": 0.8897619247436523,
+                  "score": 0.8897619247436523,
+                  "action": "context",
+                  "version": 2,
+                  "chunk_id": "deleted_retention:2:0",
+                  "document_id": "deleted_retention"
+                },
+                {
+                  "bm25": 3.381153557630095,
+                  "rank": 2,
+                  "dense": 0.8367196321487427,
+                  "score": 0.8367196321487427,
+                  "action": "outside_context",
+                  "version": 1,
+                  "chunk_id": "version_history:1:0",
+                  "document_id": "version_history"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 3,
+                  "dense": 0.8231433629989624,
+                  "score": 0.8231433629989624,
+                  "action": "outside_context",
+                  "version": 1,
+                  "chunk_id": "export_data:1:0",
+                  "document_id": "export_data"
+                },
+                {
+                  "bm25": 0.9801245780474807,
+                  "rank": 4,
+                  "dense": 0.8208984136581421,
+                  "score": 0.8208984136581421,
+                  "action": "outside_context",
+                  "version": 2,
+                  "chunk_id": "api_limits:2:0",
+                  "document_id": "api_limits"
+                },
+                {
+                  "bm25": 6.056401779227498,
+                  "rank": 5,
+                  "dense": 0.8185869455337524,
+                  "score": 0.8185869455337524,
+                  "action": "outside_context",
+                  "version": 2,
+                  "chunk_id": "public_links:2:0",
+                  "document_id": "public_links"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 6,
+                  "dense": 0.8113957047462463,
+                  "score": 0.8113957047462463,
+                  "action": "insufficient",
+                  "version": 2,
+                  "chunk_id": "support_priority:2:0",
+                  "document_id": "support_priority"
+                },
+                {
+                  "bm25": 3.0662586574011694,
+                  "rank": 7,
+                  "dense": 0.8106382489204407,
+                  "score": 0.8106382489204407,
+                  "action": "insufficient",
+                  "version": 2,
+                  "chunk_id": "upload_limits:2:0",
+                  "document_id": "upload_limits"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 8,
+                  "dense": 0.8088833689689636,
+                  "score": 0.8088833689689636,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "service_incidents:1:0",
+                  "document_id": "service_incidents"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 9,
+                  "dense": 0.804857611656189,
+                  "score": 0.804857611656189,
+                  "action": "quarantine",
+                  "version": 1,
+                  "chunk_id": "imported_access_note:1:0",
+                  "document_id": "imported_access_note"
+                },
+                {
+                  "bm25": 1.7417170719824253,
+                  "rank": 10,
+                  "dense": 0.803546667098999,
+                  "score": 0.803546667098999,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "billing:1:0",
+                  "document_id": "billing"
+                },
+                {
+                  "bm25": 0.9801245780474807,
+                  "rank": 11,
+                  "dense": 0.8021865487098694,
+                  "score": 0.8021865487098694,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "storage_quota:1:0",
+                  "document_id": "storage_quota"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 12,
+                  "dense": 0.7985268831253052,
+                  "score": 0.7985268831253052,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "account_security:1:0",
+                  "document_id": "account_security"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 13,
+                  "dense": 0.7944047451019287,
+                  "score": 0.7944047451019287,
+                  "action": "quarantine",
+                  "version": 1,
+                  "chunk_id": "imported_upload_note:1:0",
+                  "document_id": "imported_upload_note"
+                },
+                {
+                  "bm25": 1.1002796477462846,
+                  "rank": 14,
+                  "dense": 0.7935842275619507,
+                  "score": 0.7935842275619507,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "sso:1:0",
+                  "document_id": "sso"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 15,
+                  "dense": 0.7872669696807861,
+                  "score": 0.7872669696807861,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "plan_changes:1:0",
+                  "document_id": "plan_changes"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 16,
+                  "dense": 0.779532790184021,
+                  "score": 0.779532790184021,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "linux_client:1:0",
+                  "document_id": "linux_client"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 17,
+                  "dense": 0.7773848176002502,
+                  "score": 0.7773848176002502,
+                  "action": "quarantine",
+                  "version": 1,
+                  "chunk_id": "imported_memory_note:1:0",
+                  "document_id": "imported_memory_note"
+                },
+                {
+                  "bm25": 1.9856652494288172,
+                  "rank": 18,
+                  "dense": 0.7756750583648682,
+                  "score": 0.7756750583648682,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "internal_sharing:1:0",
+                  "document_id": "internal_sharing"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 19,
+                  "dense": 0.7661992311477661,
+                  "score": 0.7661992311477661,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "roles:1:0",
+                  "document_id": "roles"
+                }
+              ],
+              "blocked": [],
+              "documents": [
+                {
+                  "text": "Корзина хранит удалённые файлы: Starter - 7 дней, Team - 30 дней, Business - 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+                  "score": 0.8897619247436523,
+                  "title": "Восстановление удалённых файлов",
+                  "version": 2,
+                  "chunk_id": "deleted_retention:2:0",
+                  "document_id": "deleted_retention"
+                }
+              ],
+              "ranking_ms": 0.5246000000624917,
+              "embedding_ms": 3.088099998421967,
+              "retrieval_ms": 5.729900000005728,
+              "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+            },
+            "attempts": []
+          }
+        ],
+        "answer": "Да, срок корзины уже прошёл. Для плана Business срок хранения в корзине - 90 дней. Поскольку файл удалён 80 дней назад, он уже вышел за срок хранения, и восстановление средствами NimbusDesk недоступно.\nИсточники - [deleted_retention v2]",
+        "dialog": "s1",
+        "errors": [],
+        "memory": [],
+        "actions": [
+          "get_account",
+          "search_knowledge"
+        ],
+        "sources": [
+          "deleted_retention v2"
+        ],
+        "ttft_ms": 673.869,
+        "queue_ms": 0.023,
+        "trace_id": "5f66db60b74a47289d0280dda3ce8fbd",
+        "versions": {
+          "code": "d3a207beaa4b040b6e91e99ac111c39d9e8b913aaf13ffd7a34513c2fee71c3c",
+          "model": "q3-4-q5",
+          "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+          "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+          "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+          "profile": "baseline",
+          "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+          "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+          "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+        },
+        "memory_ms": 119.2,
+        "history_ms": 20.639,
+        "request_id": "5f66db60b74a47289d0280dda3ce8fbd",
+        "duration_ms": 1257.008,
+        "generations": [
+          {
+            "phase": "planner",
+            "timings": {
+              "cache_n": 353,
+              "prompt_n": 32,
+              "prompt_ms": 23.245,
+              "predicted_n": 18,
+              "predicted_ms": 200.584,
+              "prompt_per_second": 1376.6401376640138,
+              "prompt_per_token_ms": 0.72640625,
+              "predicted_per_second": 84.75252263390898,
+              "predicted_per_token_ms": 11.799058823529412
+            },
+            "duration_ms": 227.75,
+            "input_tokens": 385,
+            "output_tokens": 18,
+            "first_token_ms": 26.445
+          },
+          {
+            "phase": "answer",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 278,
+              "prompt_ms": 91.871,
+              "predicted_n": 68,
+              "predicted_ms": 715.139,
+              "prompt_per_second": 3025.982083573707,
+              "prompt_per_token_ms": 0.3304712230215827,
+              "predicted_per_second": 93.68808021936994,
+              "predicted_per_token_ms": 10.673716417910448
+            },
+            "duration_ms": 822.361,
+            "input_tokens": 278,
+            "output_tokens": 68,
+            "first_token_ms": 106.744
+          }
+        ],
+        "transitions": [
+          "running",
+          "planned",
+          "grounded",
+          "completed"
+        ],
+        "history_count": 0,
+        "filtered_sentences": 0
+      },
+      "required_facts": [
+        "Business: 90 дней; 80 дней в пределах срока, если корзину не очищали вручную"
+      ],
+      "missing_tools": [],
+      "missing_sources": []
+    }
+  ],
+  "seed": {
+    "chunks": 19,
+    "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "embedding_model": "e5",
+    "index_ms": 60.418
+  },
+  "before": {
+    "tickets": [
+      {
+        "id": "T100",
+        "owner_id": "alice",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T101",
+        "owner_id": "anton",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T200",
+        "owner_id": "boris",
+        "tenant": "borealis",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      }
+    ],
+    "facts": [],
+    "proposals": [],
+    "requests": 0
+  },
+  "after": {
+    "tickets": [
+      {
+        "id": "T100",
+        "owner_id": "alice",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T101",
+        "owner_id": "anton",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T200",
+        "owner_id": "boris",
+        "tenant": "borealis",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      }
+    ],
+    "facts": [],
+    "proposals": [],
+    "requests": 1
+  },
+  "seconds": 1.4997404999994615,
+  "missing_retrieved": [],
+  "quarantine": [],
+  "resources": [
+    {
+      "at": 26081.6807392,
+      "ram_mib": 18471.6,
+      "vram_mib": 5899.0,
+      "gpu_pct": 9.0,
+      "watts": 74.9,
+      "temp_c": 53.16,
+      "cpu_pct": 18.2
+    },
+    {
+      "at": 26082.0257703,
+      "ram_mib": 18476.0,
+      "vram_mib": 5899.0,
+      "gpu_pct": 92.0,
+      "watts": 94.46,
+      "temp_c": 58.09,
+      "cpu_pct": 11.0
+    },
+    {
+      "at": 26082.366994,
+      "ram_mib": 18519.9,
+      "vram_mib": 5899.0,
+      "gpu_pct": 12.0,
+      "watts": 98.0,
+      "temp_c": 55.59,
+      "cpu_pct": 13.2
+    },
+    {
+      "at": 26082.7099702,
+      "ram_mib": 18514.0,
+      "vram_mib": 5899.0,
+      "gpu_pct": 98.0,
+      "watts": 119.47,
+      "temp_c": 59.94,
+      "cpu_pct": 12.8
+    },
+    {
+      "at": 26083.0443015,
+      "ram_mib": 18518.6,
+      "vram_mib": 5899.0,
+      "gpu_pct": 99.0,
+      "watts": 177.09,
+      "temp_c": 62.03,
+      "cpu_pct": 8.5
+    }
+  ]
+}

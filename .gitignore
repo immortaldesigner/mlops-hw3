@@ -1,0 +1,11 @@
+.local/
+.models/
+.venv/
+.coverage*
+*cache*/
+.hypothesis/
+.env
+*.pyc
+*.log
+*.gguf
+*.onnx

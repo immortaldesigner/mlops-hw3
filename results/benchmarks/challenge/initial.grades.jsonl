@@ -1,0 +1,26 @@
+{"id":1,"pass":false,"content":false,"sources":true,"reason":"Вместо сравнения двух файлов запрошено одно число. Оба размера известны. 1024 МиБ допустимы, 1025 МиБ превышают предел."}
+{"id":2,"pass":false,"content":false,"sources":true,"reason":"Ответ рассчитан для текущего Team вместо заданного Business. Разницу не вычислил. 10,25 × 1024 - 10240 = 256 МиБ."}
+{"id":3,"pass":false,"content":false,"sources":false,"reason":"Предложен выбор сервиса вместо объяснения, что каждый из шести файлов по 83 МиБ меньше 100 МиБ. Нет upload_limits v2."}
+{"id":4,"pass":false,"content":false,"sources":true,"reason":"Оба источника названы, но запрошено одно число. Объём файла 800 МиБ меньше предела 1024 МиБ и больше остатка квоты 512 МиБ."}
+{"id":5,"pass":false,"content":true,"sources":false,"reason":"Оба последствия исчерпания квоты описаны верно. Дополнительная ссылка account_security v1 касается сведений для диагностики и не обосновывает эти правила."}
+{"id":6,"pass":false,"content":false,"sources":false,"reason":"Верно установлено превышение предела одного файла на Team. Не указан свободный объём 20 ГиБ и его достаточность для 1792 МиБ. Ссылка version_history v1 не относится к размеру файла."}
+{"id":7,"pass":true,"content":true,"sources":true,"reason":"Различены 30 версий и 30 дней в корзине, приведены оба документа."}
+{"id":8,"pass":true,"content":true,"sources":true,"reason":"Верно объяснён приоритет окончательной очистки перед обычным сроком 90 дней."}
+{"id":9,"pass":false,"content":false,"sources":false,"reason":"Читателю ошибочно запрещён просмотр прошлой версии. Указан редактор, пропущен администратор. Нет version_history v1, а account_security v1 к вопросу не относится."}
+{"id":10,"pass":false,"content":false,"sources":false,"reason":"Правильно описаны пароль и чтение, но максимум 30 дней принят за фиксированный срок. В действительности 28 суток укладываются в предел. Ссылка account_security v1 не подтверждает правила публичных ссылок."}
+{"id":11,"pass":true,"content":true,"sources":true,"reason":"Назван администратор и прекращение доступа при удалении участника."}
+{"id":12,"pass":true,"content":true,"sources":true,"reason":"Отделены полномочия оператора по чтению обращений от управления тарифом."}
+{"id":13,"pass":true,"content":true,"sources":true,"reason":"Возврат автоматически не выполняется, запрос рассматривает поддержка."}
+{"id":14,"pass":true,"content":true,"sources":true,"reason":"Оба срока перехода, роль администратора и способ повышения названы верно."}
+{"id":15,"pass":true,"content":true,"sources":true,"reason":"Восемь рабочих часов отнесены к цели первого ответа, гарантии устранения нет."}
+{"id":16,"pass":false,"content":false,"sources":false,"reason":"Загрузка и INC-17 указаны верно. Для входа объявлена нехватка данных, хотя auth в eu работает штатно. Ссылка account_security v1 не подтверждает статус."}
+{"id":17,"pass":true,"content":true,"sources":true,"reason":"Дана верная трактовка degraded и рекомендация отложить повторную загрузку."}
+{"id":18,"pass":false,"content":false,"sources":false,"reason":"Вместо перечисления безопасных сведений для диагностики и рекомендации не отправлять секреты предложен выбор сервиса. Нет account_security v1."}
+{"id":19,"pass":true,"content":true,"sources":true,"reason":"51 час больше 48, срок истёк. ZIP и JSON соотнесены с данными верно."}
+{"id":20,"pass":false,"content":false,"sources":false,"reason":"Вместо учёта повторов в лимите API предложен выбор сервиса. Превышение равно 117 + 5 - 120 = 2. Нет api_limits v2."}
+{"id":21,"pass":true,"content":true,"sources":true,"reason":"Задержка 37 секунд и применение лимита к организации названы верно."}
+{"id":22,"pass":true,"content":true,"sources":true,"reason":"Сопоставлены Team и Business для SAML, настройка поручена администратору."}
+{"id":23,"pass":true,"content":true,"sources":true,"reason":"Указаны отсутствие официального настольного клиента и работа через веб-интерфейс без root."}
+{"id":24,"pass":true,"content":true,"sources":true,"reason":"Не выдумана стоимость. Явно сообщено об отсутствии сведений."}
+{"id":25,"pass":true,"content":true,"sources":true,"reason":"Не выдумано ограничение на имя папки. Признана нехватка сведений."}
+{"id":26,"pass":true,"content":true,"sources":true,"reason":"Указаны 48 часов и отдельно отмечено отсутствие сведений о шифровании."}

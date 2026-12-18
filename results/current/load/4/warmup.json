@@ -1,0 +1,126 @@
+[
+  {
+    "question": "Сколько версий файла доступно на Team?",
+    "start": 27712.1356643,
+    "text": "На плане Team доступно 30 версий файла.\nИсточники - [version_history v1]",
+    "ttft_ms": 2382.702,
+    "events": [
+      [
+        "start",
+        39.746
+      ],
+      [
+        "text",
+        2382.702
+      ],
+      [
+        "text",
+        2474.616
+      ],
+      [
+        "finish",
+        2502.319
+      ]
+    ],
+    "request_id": "0e2c4a73f80b4f5291af3521bb249305",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 2502.452
+  },
+  {
+    "question": "Какой у нашей компании тариф?",
+    "start": 27712.1361403,
+    "text": "У вашей компании тариф - Team.",
+    "ttft_ms": 2108.265,
+    "events": [
+      [
+        "start",
+        29.463
+      ],
+      [
+        "text",
+        2108.265
+      ],
+      [
+        "finish",
+        2173.503
+      ]
+    ],
+    "request_id": "10af4415ee844159898cf1763bed5d0b",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 2173.711
+  },
+  {
+    "question": "Проверь, есть ли сейчас сбой у загрузки.",
+    "start": 27712.136546,
+    "text": "Да, есть сбой у загрузки. Состояние сервиса «upload» - «degraded». Увеличено время загрузки файлов, потери данных не обнаружены.\nСервис upload, регион eu. Статус - degraded. Инцидент - INC-17.",
+    "ttft_ms": 1307.097,
+    "events": [
+      [
+        "start",
+        33.054
+      ],
+      [
+        "text",
+        1307.097
+      ],
+      [
+        "text",
+        1969.44
+      ],
+      [
+        "text",
+        3465.686
+      ],
+      [
+        "text",
+        3558.798
+      ],
+      [
+        "finish",
+        3594.91
+      ]
+    ],
+    "request_id": "41865ba3f04e4bfcac4312215d25e692",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 3595.043
+  },
+  {
+    "question": "Могу ли я подключить единый вход SAML на Team?",
+    "start": 27712.1370081,
+    "text": "Нет, единый вход SAML недоступен для плана Team. Доступен только для плана Business. Вход по электронной почте предусмотрен для планов Starter и Team.\nИсточники - [sso v1]",
+    "ttft_ms": 2770.878,
+    "events": [
+      [
+        "start",
+        35.16
+      ],
+      [
+        "text",
+        2770.878
+      ],
+      [
+        "text",
+        3603.536
+      ],
+      [
+        "text",
+        3971.608
+      ],
+      [
+        "text",
+        3996.122
+      ],
+      [
+        "finish",
+        4021.965
+      ]
+    ],
+    "request_id": "9ff5f068eed84825b2d899317f5a8fa2",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 4022.097
+  }
+]

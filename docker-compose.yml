@@ -1,0 +1,55 @@
+x-python: &app
+  build: .
+  env_file: .local/.env
+  environment: &settings
+    DATABASE_URL: postgresql://nimbus:${POSTGRES_PASSWORD:?run setup}@db:5432/postgres
+    CONFIG: ${CONFIG:-baseline}
+    DOMAIN_URL: http://domain:18001
+  volumes:
+    - models:/srv/.models
+services:
+  db:
+    image: postgres:17.5-bookworm
+    environment:
+      POSTGRES_USER: nimbus
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run setup}
+      POSTGRES_DB: postgres
+    ports:
+      - "127.0.0.1:15432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U nimbus -d postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  seed:
+    <<: *app
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["sh","-c","python scripts/retrieval_models.py && python -m nimbus.storage"]
+  domain:
+    <<: *app
+    depends_on:
+      seed:
+        condition: service_completed_successfully
+    command: ["python","-m","uvicorn","nimbus.domain:app","--host","0.0.0.0","--port","18001"]
+  agent:
+    <<: *app
+    ports:
+      - "127.0.0.1:18000:18000"
+    depends_on:
+      domain:
+        condition: service_started
+    volumes:
+      - models:/srv/.models
+      - ./replays:/srv/.local/runs
+  llm:
+    <<: *app
+    network_mode: service:agent
+    depends_on: [agent]
+    command: ["python","scripts/models.py","serve","--cpu"]
+volumes:
+  pgdata:
+  models:

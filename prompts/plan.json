@@ -1,0 +1,40 @@
+{
+  "type": "object",
+  "properties": {
+    "actions": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 4,
+      "items": {
+        "type": "string",
+        "enum": [
+          "search_knowledge",
+          "get_account",
+          "get_service_status",
+          "get_ticket",
+          "propose_ticket",
+          "recall_memory"
+        ]
+      }
+    },
+    "service_id": {
+      "type": "string",
+      "enum": [
+        "upload",
+        "auth",
+        "search",
+        ""
+      ]
+    },
+    "ticket_id": {
+      "type": "string",
+      "pattern": "^(T[0-9]{1,18})?$"
+    }
+  },
+  "required": [
+    "actions",
+    "service_id",
+    "ticket_id"
+  ],
+  "additionalProperties": false
+}

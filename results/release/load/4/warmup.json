@@ -1,0 +1,130 @@
+[
+  {
+    "question": "Сколько версий файла доступно на Team?",
+    "start": 28525.9504791,
+    "text": "На плане Team доступно 30 версий файла.\nИсточники - [version_history v1]",
+    "ttft_ms": 1784.332,
+    "events": [
+      [
+        "start",
+        39.161
+      ],
+      [
+        "text",
+        1784.332
+      ],
+      [
+        "text",
+        1827.595
+      ],
+      [
+        "finish",
+        1853.336
+      ]
+    ],
+    "request_id": "681f7f67c8864d0881757282f0046617",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1853.605
+  },
+  {
+    "question": "Какой у нашей компании тариф?",
+    "start": 28525.9509637,
+    "text": "У вашей компании тариф - Team.",
+    "ttft_ms": 1633.101,
+    "events": [
+      [
+        "start",
+        41.891
+      ],
+      [
+        "text",
+        1633.101
+      ],
+      [
+        "finish",
+        1691.268
+      ]
+    ],
+    "request_id": "c0394a6f8c10411e9b108e5ea6e51466",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1691.608
+  },
+  {
+    "question": "Проверь, есть ли сейчас сбой у загрузки.",
+    "start": 28525.9515162,
+    "text": "Да, есть сбой у загрузки. Состояние сервиса «upload» - «degraded». Увеличено время загрузки файлов, потери данных не обнаружены. Incident ID: INC-17.\nСервис upload, регион eu. Статус - degraded. Инцидент - INC-17.",
+    "ttft_ms": 873.888,
+    "events": [
+      [
+        "start",
+        41.408
+      ],
+      [
+        "text",
+        873.888
+      ],
+      [
+        "text",
+        1051.865
+      ],
+      [
+        "text",
+        1568.919
+      ],
+      [
+        "text",
+        1825.243
+      ],
+      [
+        "text",
+        1869.447
+      ],
+      [
+        "finish",
+        1895.022
+      ]
+    ],
+    "request_id": "71d233f077394213b59bd37c3553014e",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1895.196
+  },
+  {
+    "question": "Могу ли я подключить единый вход SAML на Team?",
+    "start": 28525.9518906,
+    "text": "Нет, единый вход SAML недоступен для плана Team. Доступен только для плана Business. Вход по электронной почте предусмотрен для Starter и Team.\nИсточники - [sso v1]",
+    "ttft_ms": 1907.084,
+    "events": [
+      [
+        "start",
+        40.649
+      ],
+      [
+        "text",
+        1907.084
+      ],
+      [
+        "text",
+        2102.638
+      ],
+      [
+        "text",
+        2375.569
+      ],
+      [
+        "text",
+        2394.578
+      ],
+      [
+        "finish",
+        2430.771
+      ]
+    ],
+    "request_id": "2219b990ccd547888d2efedbc7afc6fc",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 2431.034
+  }
+]

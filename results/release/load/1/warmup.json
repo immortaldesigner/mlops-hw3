@@ -1,0 +1,54 @@
+[
+  {
+    "question": "Сколько версий файла доступно на Team?",
+    "start": 28502.676157,
+    "text": "На плане Team доступно 30 версий файла.\nИсточники - [version_history v1]",
+    "ttft_ms": 1987.596,
+    "events": [
+      [
+        "start",
+        141.817
+      ],
+      [
+        "text",
+        1987.596
+      ],
+      [
+        "text",
+        2013.223
+      ],
+      [
+        "finish",
+        2049.147
+      ]
+    ],
+    "request_id": "8587a81996784e4b8fca40190d8dcf27",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 2049.288
+  },
+  {
+    "question": "Какой у нашей компании тариф?",
+    "start": 28504.7254729,
+    "text": "У вашей компании тариф - Team.",
+    "ttft_ms": 953.307,
+    "events": [
+      [
+        "start",
+        25.667
+      ],
+      [
+        "text",
+        953.307
+      ],
+      [
+        "finish",
+        1011.555
+      ]
+    ],
+    "request_id": "1d07d2d29d904d46b9fd4d0f5467795b",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1011.667
+  }
+]

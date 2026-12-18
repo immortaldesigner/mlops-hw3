@@ -1,0 +1,322 @@
+{
+  "nimbus/engine.py": [
+    {
+      "start": 9,
+      "end": 26,
+      "was": [
+        "from .grounding import RATE, SIZE, compare_size, current_rate, one_size, supplement\n"
+      ]
+    },
+    {
+      "start": 43,
+      "end": 43,
+      "was": [
+        "    re.IGNORECASE,\n",
+        ")\n",
+        "OWN_PLAN = re.compile(\n",
+        "    r\"\\b(?:мы|я)\\s+(?:(?:уже|работаем|работаю|перешли|переш[её]л|сейчас)\\s+)?\"\n",
+        "    r\"(?:на|используем|использую)\\s+\"\n",
+        "    r\"(?:тариф\\w*|[a-z])|\\bу меня\\b|\\b(?:наш|мо[еёяий])\\w*\\s+(?:тариф|план)|\"\n",
+        "    r\"\\b(?:оплачиваю|оплачиваем|пользуюсь|пользуемся|платим за|плачу за|\"\n",
+        "    r\"подписан(?:а|ы)? на|перешли на|используем|использую|работаем на|работаю на)\\b|\"\n",
+        "    r\"\\b(?:могу|можем|смогу|сможем)\\b.{0,30}\\b(?:загрузить|залить|отправить)\",\n"
+      ]
+    },
+    {
+      "start": 63,
+      "end": 71,
+      "was": [
+        "def named_service(question):\n"
+      ]
+    },
+    {
+      "start": 73,
+      "end": 74,
+      "was": [
+        "        (\"upload\", \"загруз|upload\"),\n"
+      ]
+    },
+    {
+      "start": 75,
+      "end": 76,
+      "was": [
+        "        (\"auth\", \"вход|авторизац|auth\"),\n"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 84,
+      "was": []
+    },
+    {
+      "start": 85,
+      "end": 95,
+      "was": []
+    },
+    {
+      "start": 104,
+      "end": 105,
+      "was": [
+        "    dynamic = bool(\n",
+        "        re.search(r\"текущ|действующ|у нас|\\bнаш\\w*|\\bмо[яеёи]\\w*|фактическ|сейчас\", q)\n",
+        "        or OWN_PLAN.search(q)\n",
+        "    )\n"
+      ]
+    },
+    {
+      "start": 121,
+      "end": 122,
+      "was": []
+    },
+    {
+      "start": 124,
+      "end": 125,
+      "was": [
+        "            r\"сбой|массов|авари|упал|лежит|проблем.{0,25}сейчас|сейчас.{0,25}проблем|работает ли|доступен ли.{0,15}сервис\",\n"
+      ]
+    },
+    {
+      "start": 129,
+      "end": 137,
+      "was": []
+    },
+    {
+      "start": 143,
+      "end": 152,
+      "was": [
+        "    sized_file = bool(SIZE.search(q) and re.search(\"файл|загруз|залить\", q))\n"
+      ]
+    },
+    {
+      "start": 153,
+      "end": 153,
+      "was": [
+        "        # Явное название тарифа без привязки к пользователю \u2014 вопрос о правилах.\n",
+        "        named = re.search(r\"\\b(team|starter|business)\\b\", q)\n"
+      ]
+    },
+    {
+      "start": 157,
+      "end": 166,
+      "was": [
+        "    elif POLICY.search(q) or (\n",
+        "        not status_question\n",
+        "        and not change\n",
+        "        and not tickets\n",
+        "        and (not actions or actions == [\"recall_memory\"] and not memory_question)\n"
+      ]
+    },
+    {
+      "start": 212,
+      "end": 216,
+      "was": [
+        "def safe_sentence(s, evidence):\n",
+        "    if any(x not in evidence for x in re.findall(r\"\\b(?:T\\d+|INC-\\d+)\\b\", s.upper())):\n",
+        "        return False\n",
+        "    return not re.search(\n",
+        "        r\"(?:обращение|тикет|заявка).{0,18}(?:создан|отправлен|зарегистрирован)|(?:создал|отправил).{0,15}(обращение|тикет)\",\n",
+        "        s,\n",
+        "        re.IGNORECASE,\n",
+        "    )\n"
+      ]
+    },
+    {
+      "start": 231,
+      "end": 234,
+      "was": [
+        "        chunk, pending = pending, \"\"\n"
+      ]
+    },
+    {
+      "start": 235,
+      "end": 237,
+      "was": [
+        "            yield re.sub(r\"\\[[\\w.-]+\\s+v\\d+\\]\", \"\", chunk)\n",
+        "            emitted = emitted or bool(chunk.strip())\n"
+      ]
+    },
+    {
+      "start": 239,
+      "end": 240,
+      "was": []
+    },
+    {
+      "start": 242,
+      "end": 243,
+      "was": [
+        "            yield re.sub(r\"\\[[\\w.-]+\\s+v\\d+\\]\", \"\", pending)\n"
+      ]
+    },
+    {
+      "start": 321,
+      "end": 322,
+      "was": [
+        "            matches = await tools.call(action, {\"query\": q})\n"
+      ]
+    },
+    {
+      "start": 332,
+      "end": 342,
+      "was": []
+    },
+    {
+      "start": 355,
+      "end": 356,
+      "was": [
+        "            matches = await tools.call(\"search_knowledge\", {\"query\": q})\n"
+      ]
+    },
+    {
+      "start": 388,
+      "end": 388,
+      "was": [
+        "    trace[\"sources\"] = [f\"{d['document_id']} v{d['version']}\" for d in documents]\n"
+      ]
+    },
+    {
+      "start": 389,
+      "end": 390,
+      "was": []
+    },
+    {
+      "start": 392,
+      "end": 397,
+      "was": []
+    },
+    {
+      "start": 401,
+      "end": 411,
+      "was": [
+        "    elif SIZE.search(q) and not one_size(q):\n",
+        "        trace[\"grounding\"] = \"ambiguous_size\"\n",
+        "        yield \"Уточните размер одного файла в МиБ или ГиБ. Укажите одно число без разделителей тысяч.\"\n",
+        "    elif calculation := compare_size(q, documents, account):\n",
+        "        trace[\"grounding\"] = \"decimal_comparison\"\n",
+        "        yield calculation\n"
+      ]
+    },
+    {
+      "start": 413,
+      "end": 414,
+      "was": []
+    },
+    {
+      "start": 423,
+      "end": 425,
+      "was": []
+    },
+    {
+      "start": 429,
+      "end": 433,
+      "was": [
+        "    if documents:\n"
+      ]
+    }
+  ],
+  "nimbus/grounding.py": [
+    {
+      "start": 4,
+      "end": 7,
+      "was": []
+    },
+    {
+      "start": 11,
+      "end": 15,
+      "was": [
+        "SIZE = re.compile(r\"(?<!\\w)([-+\u2212.,]?\\d[\\d\\s_.,’'/+\u2212\u2013\u2014-]*?)\\s*\" + UNIT, re.IGNORECASE)\n",
+        "NUMBER = r\"(?:\\d{1,15}|\\d{1,3}(?:[ \\u00a0\\u202f]\\d{3}){1,4})(?:[.,]\\d{1,9})?\"\n"
+      ]
+    },
+    {
+      "start": 16,
+      "end": 21,
+      "was": [
+        "RATE = re.compile(r\"\\bretry[ -]?after\\b|\\b429\\b|(?:лимит|ограничени).{0,24}запрос\", re.IGNORECASE)\n"
+      ]
+    },
+    {
+      "start": 22,
+      "end": 81,
+      "was": []
+    },
+    {
+      "start": 88,
+      "end": 98,
+      "was": []
+    },
+    {
+      "start": 99,
+      "end": 102,
+      "was": [
+        "    sizes = SIZE.findall(question)\n",
+        "    if len(sizes) == 1 and re.fullmatch(NUMBER, sizes[0][0]):\n",
+        "        return sizes[0]\n"
+      ]
+    },
+    {
+      "start": 105,
+      "end": 111,
+      "was": [
+        "def compare_size(question, docs, account):\n",
+        "    parsed = one_size(question)\n",
+        "    if not parsed:\n"
+      ]
+    },
+    {
+      "start": 112,
+      "end": 165,
+      "was": [
+        "    size, unit = parsed\n"
+      ]
+    },
+    {
+      "start": 169,
+      "end": 197,
+      "was": [
+        "        limits = PLANS.findall(text)\n",
+        "        named = [\n",
+        "            p\n",
+        "            for p, _, _ in limits\n",
+        "            if re.search(r\"\\b\" + re.escape(p) + r\"\\b\", question, re.IGNORECASE)\n",
+        "        ]\n",
+        "        if len(named) > 1:\n",
+        "            return None\n",
+        "        current = account.get(\"plan\")\n",
+        "        selected = current or (named[0] if named else None)\n",
+        "        for plan, amount, measure in limits:\n",
+        "            if plan != selected:\n",
+        "                continue\n",
+        "            delta = mib(size, unit) - mib(amount, measure)\n",
+        "            allowed = delta < 0 or (delta == 0 and \"граница включается\" in text.lower())\n",
+        "            if delta == 0 and not allowed:\n",
+        "                return None\n",
+        "            reason = \"укладывается в лимит\" if allowed else \"превышает лимит\"\n",
+        "            answer = \"Да\" if allowed else \"Нет\"\n",
+        "            prefix = \"По данным учётной записи, ваш тариф \u2014 \" + current + \". \" if current else \"\"\n",
+        "            conclusion = (\n",
+        "                \"Суммарную квоту хранилища проверяют отдельно.\" if \"квот\" in text.lower() else \"\"\n"
+      ]
+    },
+    {
+      "start": 198,
+      "end": 420,
+      "was": [
+        "            return f\"{prefix}{answer}, по размеру одного файла {size} {unit} {reason} {plan} ({amount} {measure}). {conclusion}\".strip()\n"
+      ]
+    },
+    {
+      "start": 444,
+      "end": 446,
+      "was": [
+        "                        if re.search(r\"retry-after|повторять запрос\", s, re.IGNORECASE)\n"
+      ]
+    },
+    {
+      "start": 471,
+      "end": 472,
+      "was": [
+        "                if \"веб-интерфейс\" in sentence.lower():\n"
+      ]
+    }
+  ]
+}

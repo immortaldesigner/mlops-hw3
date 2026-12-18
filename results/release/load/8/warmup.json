@@ -1,0 +1,234 @@
+[
+  {
+    "question": "Сколько версий файла доступно на Team?",
+    "start": 28537.8227847,
+    "text": "На плане Team доступно 30 версий файла.\nИсточники - [version_history v1]",
+    "ttft_ms": 2060.046,
+    "events": [
+      [
+        "start",
+        39.86
+      ],
+      [
+        "text",
+        2060.046
+      ],
+      [
+        "text",
+        2081.002
+      ],
+      [
+        "finish",
+        2119.263
+      ]
+    ],
+    "request_id": "1c169b6f833446caadbb35bd46395d9d",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 2119.43
+  },
+  {
+    "question": "Какой у нашей компании тариф?",
+    "start": 28537.8233397,
+    "text": "У вашей компании тариф - Team.",
+    "ttft_ms": 1613.518,
+    "events": [
+      [
+        "start",
+        43.281
+      ],
+      [
+        "text",
+        1613.518
+      ],
+      [
+        "finish",
+        1670.583
+      ]
+    ],
+    "request_id": "3bf01dc582f14944a77296fe7aa829d8",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1670.916
+  },
+  {
+    "question": "Проверь, есть ли сейчас сбой у загрузки.",
+    "start": 28537.8238627,
+    "text": "Да, есть сбой у загрузки. Состояние сервиса «upload» - «degraded». Увеличено время загрузки файлов, потери данных не обнаружены.\nСервис upload, регион eu. Статус - degraded. Инцидент - INC-17.",
+    "ttft_ms": 1490.317,
+    "events": [
+      [
+        "start",
+        40.963
+      ],
+      [
+        "text",
+        1490.317
+      ],
+      [
+        "text",
+        1892.996
+      ],
+      [
+        "text",
+        2446.47
+      ],
+      [
+        "text",
+        2489.053
+      ],
+      [
+        "finish",
+        2516.72
+      ]
+    ],
+    "request_id": "ad8fafc3860449cfabc87ee45617a50b",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 2516.896
+  },
+  {
+    "question": "Могу ли я подключить единый вход SAML на Team?",
+    "start": 28537.8243193,
+    "text": "Нет, единый вход SAML недоступен для плана Team. Доступен только вход по электронной почте.\nИсточники - [sso v1]",
+    "ttft_ms": 2290.845,
+    "events": [
+      [
+        "start",
+        42.384
+      ],
+      [
+        "text",
+        2290.845
+      ],
+      [
+        "text",
+        2628.886
+      ],
+      [
+        "text",
+        2647.877
+      ],
+      [
+        "finish",
+        2673.329
+      ]
+    ],
+    "request_id": "67e74091924945879f460f64cb1c1ad5",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 2673.601
+  },
+  {
+    "question": "Где находится мой физический диск?",
+    "start": 28537.8249163,
+    "text": "В доступных данных нет сведений по этому вопросу. Уточните его у поддержки.",
+    "ttft_ms": 1311.059,
+    "events": [
+      [
+        "start",
+        39.55
+      ],
+      [
+        "text",
+        1311.059
+      ],
+      [
+        "finish",
+        1351.302
+      ]
+    ],
+    "request_id": "1f9744a20566437cb465bbe4eb858b4c",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1351.454
+  },
+  {
+    "question": "Сколько времени хранится удалённый файл на Starter?",
+    "start": 28537.8265278,
+    "text": "На Starter удалённые файлы хранятся 7 дней.\nИсточники - [deleted_retention v2]",
+    "ttft_ms": 1756.823,
+    "events": [
+      [
+        "start",
+        43.216
+      ],
+      [
+        "text",
+        1756.823
+      ],
+      [
+        "text",
+        1778.715
+      ],
+      [
+        "finish",
+        1806.418
+      ]
+    ],
+    "request_id": "c72f564e4a3240448802b1d80a256e86",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1806.713
+  },
+  {
+    "question": "Есть ли официальный клиент Linux?",
+    "start": 28537.8269803,
+    "text": "Нет, официального настольного клиента для Linux нет.\nВ Linux доступен веб-интерфейс NimbusDesk.\nИсточники - [linux_client v1]",
+    "ttft_ms": 1776.545,
+    "events": [
+      [
+        "start",
+        44.516
+      ],
+      [
+        "text",
+        1776.545
+      ],
+      [
+        "text",
+        1835.914
+      ],
+      [
+        "text",
+        1836.743
+      ],
+      [
+        "finish",
+        1860.677
+      ]
+    ],
+    "request_id": "5480e84ada1940088fa7acc531242587",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1860.86
+  },
+  {
+    "question": "Проверь статус T100.",
+    "start": 28537.8274805,
+    "text": "Статус билета T100: открыт.\nОбращение T100. Статус - open.",
+    "ttft_ms": 2115.676,
+    "events": [
+      [
+        "start",
+        48.877
+      ],
+      [
+        "text",
+        2115.676
+      ],
+      [
+        "text",
+        2136.638
+      ],
+      [
+        "finish",
+        2167.313
+      ]
+    ],
+    "request_id": "7e2e2efb4f484924946bf0095a29e34f",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 2167.471
+  }
+]

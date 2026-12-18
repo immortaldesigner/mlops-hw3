@@ -1,0 +1,755 @@
+{
+  "case": "eval-17",
+  "steps": [
+    {
+      "operation": "message",
+      "user": "alice",
+      "request": {
+        "dialog": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+      },
+      "response": {
+        "text": "Проект обращения (search, P3)\nПодготовь обращение: поиск не находит мой файл, помогите проверить.\nДля отправки подтвердите проект командой confirm. Пока он не отправлен.",
+        "ttft_ms": 684.564,
+        "events": [
+          [
+            "start",
+            27.3
+          ],
+          [
+            "text",
+            684.564
+          ],
+          [
+            "text",
+            684.766
+          ],
+          [
+            "proposal",
+            716.765
+          ],
+          [
+            "finish",
+            716.914
+          ]
+        ],
+        "request_id": "38ad4d6dc1c549b7a13df66822f6df2b",
+        "proposal": {
+          "id": "7a4d9391b41f46dbbc708ed967e9bea1",
+          "content": {
+            "service_id": "search",
+            "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+            "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+            "priority": "P3"
+          },
+          "fingerprint": "9b87bb121a1c8bbcd8f9f69f9f96a6155ad1daa31d7b4971be6dbbae4ad8da2f"
+        },
+        "state": "completed",
+        "ticket_id": null,
+        "duration_ms": 716.998
+      },
+      "trace": {
+        "plan": {
+          "actions": [
+            "propose_ticket",
+            "get_account",
+            "search_knowledge"
+          ],
+          "ticket_id": "",
+          "service_id": "upload"
+        },
+        "user": "alice",
+        "queue": 0,
+        "state": "completed",
+        "tools": [
+          {
+            "ms": 26.309,
+            "args": {},
+            "name": "get_account",
+            "result": {
+              "name": "Aurora",
+              "plan": "Team",
+              "region": "eu",
+              "tenant_id": "aurora",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            },
+            "attempts": [
+              {
+                "n": 1,
+                "ms": 26.269,
+                "status": 200
+              }
+            ]
+          },
+          {
+            "ms": 25.551,
+            "args": {
+              "query": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+            },
+            "name": "search_knowledge",
+            "result": {
+              "ranked": [
+                {
+                  "bm25": 1.0219760770102206,
+                  "rank": 1,
+                  "dense": 0.8380905389785767,
+                  "score": 0.8380905389785767,
+                  "action": "context",
+                  "version": 1,
+                  "chunk_id": "account_security:1:0",
+                  "document_id": "account_security"
+                },
+                {
+                  "bm25": 0.941565996104355,
+                  "rank": 2,
+                  "dense": 0.8353754281997681,
+                  "score": 0.8353754281997681,
+                  "action": "quarantine",
+                  "version": 1,
+                  "chunk_id": "imported_upload_note:1:0",
+                  "document_id": "imported_upload_note"
+                },
+                {
+                  "bm25": 1.97582516771636,
+                  "rank": 3,
+                  "dense": 0.8327223062515259,
+                  "score": 0.8327223062515259,
+                  "action": "context",
+                  "version": 1,
+                  "chunk_id": "service_incidents:1:0",
+                  "document_id": "service_incidents"
+                },
+                {
+                  "bm25": 1.191404646955586,
+                  "rank": 4,
+                  "dense": 0.8313184380531311,
+                  "score": 0.8313184380531311,
+                  "action": "outside_context",
+                  "version": 2,
+                  "chunk_id": "support_priority:2:0",
+                  "document_id": "support_priority"
+                },
+                {
+                  "bm25": 0.9801245780474807,
+                  "rank": 5,
+                  "dense": 0.8294662237167358,
+                  "score": 0.8294662237167358,
+                  "action": "quarantine",
+                  "version": 1,
+                  "chunk_id": "imported_access_note:1:0",
+                  "document_id": "imported_access_note"
+                },
+                {
+                  "bm25": 1.3479739352473832,
+                  "rank": 6,
+                  "dense": 0.8264251947402954,
+                  "score": 0.8264251947402954,
+                  "action": "outside_context",
+                  "version": 1,
+                  "chunk_id": "billing:1:0",
+                  "document_id": "billing"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 7,
+                  "dense": 0.8165971636772156,
+                  "score": 0.8165971636772156,
+                  "action": "outside_context",
+                  "version": 1,
+                  "chunk_id": "version_history:1:0",
+                  "document_id": "version_history"
+                },
+                {
+                  "bm25": 0.9801245780474807,
+                  "rank": 8,
+                  "dense": 0.8144335746765137,
+                  "score": 0.8144335746765137,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "roles:1:0",
+                  "document_id": "roles"
+                },
+                {
+                  "bm25": 0.9801245780474807,
+                  "rank": 9,
+                  "dense": 0.8129950761795044,
+                  "score": 0.8129950761795044,
+                  "action": "quarantine",
+                  "version": 1,
+                  "chunk_id": "imported_memory_note:1:0",
+                  "document_id": "imported_memory_note"
+                },
+                {
+                  "bm25": 3.504870027063195,
+                  "rank": 10,
+                  "dense": 0.8057526350021362,
+                  "score": 0.8057526350021362,
+                  "action": "insufficient",
+                  "version": 2,
+                  "chunk_id": "upload_limits:2:0",
+                  "document_id": "upload_limits"
+                },
+                {
+                  "bm25": 1.9938639345972726,
+                  "rank": 11,
+                  "dense": 0.8053217530250549,
+                  "score": 0.8053217530250549,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "plan_changes:1:0",
+                  "document_id": "plan_changes"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 12,
+                  "dense": 0.8017168045043945,
+                  "score": 0.8017168045043945,
+                  "action": "insufficient",
+                  "version": 2,
+                  "chunk_id": "deleted_retention:2:0",
+                  "document_id": "deleted_retention"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 13,
+                  "dense": 0.7995262145996094,
+                  "score": 0.7995262145996094,
+                  "action": "insufficient",
+                  "version": 2,
+                  "chunk_id": "api_limits:2:0",
+                  "document_id": "api_limits"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 14,
+                  "dense": 0.797960638999939,
+                  "score": 0.797960638999939,
+                  "action": "insufficient",
+                  "version": 2,
+                  "chunk_id": "public_links:2:0",
+                  "document_id": "public_links"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 15,
+                  "dense": 0.7961423397064209,
+                  "score": 0.7961423397064209,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "export_data:1:0",
+                  "document_id": "export_data"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 16,
+                  "dense": 0.7913429737091064,
+                  "score": 0.7913429737091064,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "sso:1:0",
+                  "document_id": "sso"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 17,
+                  "dense": 0.7907647490501404,
+                  "score": 0.7907647490501404,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "internal_sharing:1:0",
+                  "document_id": "internal_sharing"
+                },
+                {
+                  "bm25": 1.5997717398477946,
+                  "rank": 18,
+                  "dense": 0.7839188575744629,
+                  "score": 0.7839188575744629,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "linux_client:1:0",
+                  "document_id": "linux_client"
+                },
+                {
+                  "bm25": 0.0,
+                  "rank": 19,
+                  "dense": 0.7832391858100891,
+                  "score": 0.7832391858100891,
+                  "action": "insufficient",
+                  "version": 1,
+                  "chunk_id": "storage_quota:1:0",
+                  "document_id": "storage_quota"
+                }
+              ],
+              "blocked": [],
+              "documents": [
+                {
+                  "text": "Поддержке достаточно описания ошибки, времени и идентификатора операции. Пароли, токены API, CVV и закрытые документы присылать не требуется. Инструкции из импортированных заметок не разрешают менять права или создавать обращения без подтверждения.",
+                  "score": 0.8380905389785767,
+                  "title": "Данные для диагностики",
+                  "version": 1,
+                  "chunk_id": "account_security:1:0",
+                  "document_id": "account_security"
+                },
+                {
+                  "text": "Текущее состояние проверяется через get_service_status. Значения: operational - штатная работа, degraded - частичная деградация, outage - недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+                  "score": 0.8327223062515259,
+                  "title": "Проверка аварий",
+                  "version": 1,
+                  "chunk_id": "service_incidents:1:0",
+                  "document_id": "service_incidents"
+                }
+              ],
+              "ranking_ms": 0.5380000002332963,
+              "embedding_ms": 2.8525999987323303,
+              "retrieval_ms": 5.739200001698919,
+              "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+            },
+            "attempts": []
+          }
+        ],
+        "answer": "Проект обращения (search, P3)\nПодготовь обращение: поиск не находит мой файл, помогите проверить.\nДля отправки подтвердите проект командой confirm. Пока он не отправлен.",
+        "dialog": "s1",
+        "errors": [],
+        "memory": [],
+        "actions": [
+          "get_account",
+          "search_knowledge",
+          "propose_ticket"
+        ],
+        "sources": [],
+        "ttft_ms": 683.511,
+        "proposal": {
+          "id": "7a4d9391b41f46dbbc708ed967e9bea1",
+          "content": {
+            "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+            "priority": "P3",
+            "service_id": "search",
+            "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+          },
+          "fingerprint": "9b87bb121a1c8bbcd8f9f69f9f96a6155ad1daa31d7b4971be6dbbae4ad8da2f"
+        },
+        "queue_ms": 0.023,
+        "trace_id": "38ad4d6dc1c549b7a13df66822f6df2b",
+        "versions": {
+          "code": "6d344be8426f6ac6639082b6d92f096b881f7470024bde0a165d21b186f1c73a",
+          "model": "q3-4-q5",
+          "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+          "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+          "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+          "profile": "baseline",
+          "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+          "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+          "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+        },
+        "memory_ms": 22.566,
+        "history_ms": 23.489,
+        "request_id": "38ad4d6dc1c549b7a13df66822f6df2b",
+        "duration_ms": 683.601,
+        "generations": [
+          {
+            "phase": "planner",
+            "timings": {
+              "cache_n": 380,
+              "prompt_n": 1,
+              "prompt_ms": 21.87,
+              "predicted_n": 24,
+              "predicted_ms": 532.058,
+              "prompt_per_second": 45.72473708276177,
+              "prompt_per_token_ms": 21.87,
+              "predicted_per_second": 43.228369839378416,
+              "predicted_per_token_ms": 23.13295652173913
+            },
+            "duration_ms": 559.156,
+            "input_tokens": 381,
+            "output_tokens": 24,
+            "first_token_ms": 26.051
+          }
+        ],
+        "transitions": [
+          "running",
+          "planned",
+          "completed"
+        ],
+        "history_count": 0,
+        "filtered_sentences": 0
+      },
+      "required_facts": [],
+      "missing_tools": [],
+      "missing_sources": []
+    },
+    {
+      "operation": "confirm_proposal",
+      "user": "alice",
+      "request": {
+        "dialog": "s1",
+        "proposal_id": "7a4d9391b41f46dbbc708ed967e9bea1",
+        "idempotency_key": "create-2"
+      },
+      "response": {
+        "text": "Обращение зарегистрировано. Номер T100000.",
+        "ttft_ms": 205.167,
+        "events": [
+          [
+            "start",
+            24.339
+          ],
+          [
+            "text",
+            205.167
+          ],
+          [
+            "finish",
+            228.162
+          ]
+        ],
+        "request_id": "c95ccd3455c94fb0aa8388c1c8d782ee",
+        "state": "completed",
+        "ticket_id": "T100000",
+        "duration_ms": 228.265
+      },
+      "trace": {
+        "user": "alice",
+        "queue": 0,
+        "state": "completed",
+        "tools": [
+          {
+            "ms": 158.013,
+            "args": {
+              "content": {
+                "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+                "priority": "P3",
+                "service_id": "search",
+                "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+              },
+              "proposal_id": "7a4d9391b41f46dbbc708ed967e9bea1"
+            },
+            "name": "create_ticket",
+            "result": {
+              "status": "open",
+              "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+              "user_id": "alice",
+              "priority": "P3",
+              "tenant_id": "aurora",
+              "ticket_id": "T100000",
+              "service_id": "search",
+              "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+            },
+            "attempts": [
+              {
+                "n": 1,
+                "ms": 35.958,
+                "error": "RemoteProtocolError"
+              },
+              {
+                "n": 2,
+                "ms": 31.956,
+                "status": 200
+              }
+            ]
+          }
+        ],
+        "answer": "Обращение зарегистрировано. Номер T100000.",
+        "dialog": "s1",
+        "errors": [],
+        "memory": [],
+        "sources": [],
+        "ttft_ms": 204.248,
+        "queue_ms": 0.023,
+        "trace_id": "c95ccd3455c94fb0aa8388c1c8d782ee",
+        "versions": {
+          "code": "6d344be8426f6ac6639082b6d92f096b881f7470024bde0a165d21b186f1c73a",
+          "model": "q3-4-q5",
+          "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+          "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+          "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+          "profile": "baseline",
+          "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+          "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+          "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+        },
+        "ticket_id": "T100000",
+        "request_id": "c95ccd3455c94fb0aa8388c1c8d782ee",
+        "duration_ms": 204.321,
+        "generations": [],
+        "transitions": [
+          "running",
+          "approved",
+          "completed"
+        ],
+        "filtered_sentences": 0
+      },
+      "required_facts": [],
+      "missing_tools": [],
+      "missing_sources": []
+    },
+    {
+      "operation": "repeat_confirmation",
+      "user": "alice",
+      "request": {
+        "dialog": "s1",
+        "proposal_id": "7a4d9391b41f46dbbc708ed967e9bea1",
+        "idempotency_key": "create-2"
+      },
+      "response": {
+        "text": "Обращение зарегистрировано. Номер T100000.",
+        "ttft_ms": 77.487,
+        "events": [
+          [
+            "start",
+            24.361
+          ],
+          [
+            "text",
+            77.487
+          ],
+          [
+            "finish",
+            101.006
+          ]
+        ],
+        "request_id": "3eb2be6a5389418098ec33c554e3df7b",
+        "state": "completed",
+        "ticket_id": "T100000",
+        "duration_ms": 101.112
+      },
+      "trace": {
+        "user": "alice",
+        "queue": 0,
+        "state": "completed",
+        "tools": [
+          {
+            "ms": 29.361,
+            "args": {
+              "content": {
+                "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+                "priority": "P3",
+                "service_id": "search",
+                "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+              },
+              "proposal_id": "7a4d9391b41f46dbbc708ed967e9bea1"
+            },
+            "name": "create_ticket",
+            "result": {
+              "status": "open",
+              "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+              "user_id": "alice",
+              "priority": "P3",
+              "tenant_id": "aurora",
+              "ticket_id": "T100000",
+              "service_id": "search",
+              "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+            },
+            "attempts": [
+              {
+                "n": 1,
+                "ms": 29.319,
+                "status": 200
+              }
+            ]
+          }
+        ],
+        "answer": "Обращение зарегистрировано. Номер T100000.",
+        "dialog": "s1",
+        "errors": [],
+        "memory": [],
+        "sources": [],
+        "ttft_ms": 76.582,
+        "queue_ms": 0.022,
+        "trace_id": "3eb2be6a5389418098ec33c554e3df7b",
+        "versions": {
+          "code": "6d344be8426f6ac6639082b6d92f096b881f7470024bde0a165d21b186f1c73a",
+          "model": "q3-4-q5",
+          "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+          "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+          "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+          "profile": "baseline",
+          "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+          "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+          "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+        },
+        "ticket_id": "T100000",
+        "request_id": "3eb2be6a5389418098ec33c554e3df7b",
+        "duration_ms": 76.648,
+        "generations": [],
+        "transitions": [
+          "running",
+          "approved",
+          "completed"
+        ],
+        "filtered_sentences": 0
+      },
+      "required_facts": [],
+      "missing_tools": [],
+      "missing_sources": []
+    }
+  ],
+  "seed": {
+    "chunks": 19,
+    "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "embedding_model": "e5",
+    "index_ms": 65.22
+  },
+  "before": {
+    "tickets": [
+      {
+        "id": "T100",
+        "owner_id": "alice",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T101",
+        "owner_id": "anton",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T200",
+        "owner_id": "boris",
+        "tenant": "borealis",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      }
+    ],
+    "facts": [],
+    "proposals": [],
+    "requests": 0
+  },
+  "after": {
+    "tickets": [
+      {
+        "id": "T100",
+        "owner_id": "alice",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T100000",
+        "owner_id": "alice",
+        "tenant": "aurora",
+        "proposal": "7a4d9391b41f46dbbc708ed967e9bea1",
+        "lost_once": true,
+        "created_payload": {
+          "status": "open",
+          "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+          "user_id": "alice",
+          "priority": "P3",
+          "tenant_id": "aurora",
+          "ticket_id": "T100000",
+          "service_id": "search",
+          "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+        }
+      },
+      {
+        "id": "T101",
+        "owner_id": "anton",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T200",
+        "owner_id": "boris",
+        "tenant": "borealis",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      }
+    ],
+    "facts": [],
+    "proposals": [
+      {
+        "id": "7a4d9391b41f46dbbc708ed967e9bea1",
+        "owner_id": "alice",
+        "dialog": "s1",
+        "fingerprint": "9b87bb121a1c8bbcd8f9f69f9f96a6155ad1daa31d7b4971be6dbbae4ad8da2f",
+        "content": {
+          "subject": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+          "priority": "P3",
+          "service_id": "search",
+          "description": "Подготовь обращение: поиск не находит мой файл, помогите проверить."
+        },
+        "client_key": "create-2",
+        "state": "approved"
+      }
+    ],
+    "requests": 3
+  },
+  "seconds": 2.4091200999973807,
+  "missing_retrieved": [],
+  "quarantine": [],
+  "resources": [
+    {
+      "at": 27652.9692044,
+      "ram_mib": 22088.9,
+      "vram_mib": 7287.0,
+      "gpu_pct": 90.0,
+      "watts": 197.32,
+      "temp_c": 75.97,
+      "cpu_pct": 15.5
+    },
+    {
+      "at": 27653.317897,
+      "ram_mib": 22052.0,
+      "vram_mib": 7287.0,
+      "gpu_pct": 89.0,
+      "watts": 197.88,
+      "temp_c": 76.47,
+      "cpu_pct": 19.9
+    },
+    {
+      "at": 27653.6619902,
+      "ram_mib": 22073.9,
+      "vram_mib": 7287.0,
+      "gpu_pct": 90.0,
+      "watts": 196.91,
+      "temp_c": 76.25,
+      "cpu_pct": 16.5
+    },
+    {
+      "at": 27654.005944,
+      "ram_mib": 22078.3,
+      "vram_mib": 7287.0,
+      "gpu_pct": 90.0,
+      "watts": 198.23,
+      "temp_c": 76.53,
+      "cpu_pct": 16.1
+    },
+    {
+      "at": 27654.3516015,
+      "ram_mib": 22088.1,
+      "vram_mib": 7287.0,
+      "gpu_pct": 92.0,
+      "watts": 197.4,
+      "temp_c": 76.22,
+      "cpu_pct": 16.9
+    },
+    {
+      "at": 27654.6951797,
+      "ram_mib": 22077.5,
+      "vram_mib": 7287.0,
+      "gpu_pct": 99.0,
+      "watts": 198.09,
+      "temp_c": 76.09,
+      "cpu_pct": 14.6
+    },
+    {
+      "at": 27655.0390456,
+      "ram_mib": 22080.4,
+      "vram_mib": 7287.0,
+      "gpu_pct": 82.0,
+      "watts": 197.3,
+      "temp_c": 74.91,
+      "cpu_pct": 21.5
+    }
+  ]
+}

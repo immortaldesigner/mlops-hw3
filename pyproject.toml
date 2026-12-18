@@ -1,0 +1,19 @@
+[project]
+name = "nimbusdesk"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi==0.168.2","uvicorn==0.58.0","httpx==0.29.0","psycopg[binary]==3.3.10",
+  "psutil==7.2.2","numpy==2.5.5","requests==2.34.2","tokenizers==1.0.0",
+  "onnxruntime==1.32.0","python-dotenv==1.2.4","pydantic==2.14.4"
+]
+[dependency-groups]
+dev = ["pytest==9.2.0","pytest-cov==7.1.0","hypothesis==6.177.1","ruff==0.17.7","mypy==2.5.0"]
+[tool.ruff]
+line-length = 100
+exclude = ["tools", ".venv", ".local", ".models"]
+[tool.mypy]
+ignore_missing_imports=true
+check_untyped_defs=true
+[tool.pytest.ini_options]
+testpaths=["tests"]

@@ -1,0 +1,126 @@
+[
+  {
+    "question": "Сколько версий файла доступно на Team?",
+    "start": 25540.8352814,
+    "text": "На плане Team доступно 30 версий файла.\nИсточники - [version_history v1]",
+    "ttft_ms": 1423.158,
+    "events": [
+      [
+        "start",
+        26.391
+      ],
+      [
+        "text",
+        1423.158
+      ],
+      [
+        "text",
+        1434.59
+      ],
+      [
+        "finish",
+        1457.187
+      ]
+    ],
+    "request_id": "79c0342386bd47399448658520bb79ce",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1457.311
+  },
+  {
+    "question": "Какой у нашей компании тариф?",
+    "start": 25540.8356778,
+    "text": "У вашей компании тариф - Team.",
+    "ttft_ms": 1373.848,
+    "events": [
+      [
+        "start",
+        26.88
+      ],
+      [
+        "text",
+        1373.848
+      ],
+      [
+        "finish",
+        1416.755
+      ]
+    ],
+    "request_id": "095c621d89504d85836a3abd2205f3e2",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1416.883
+  },
+  {
+    "question": "Проверь, есть ли сейчас сбой у загрузки.",
+    "start": 25540.8360345,
+    "text": "Да, есть сбой у загрузки. Состояние сервиса «upload» - «degraded». Увеличено время загрузки файлов, потери данных не обнаружены.\nСервис upload, регион eu. Статус - degraded. Инцидент - INC-17.",
+    "ttft_ms": 783.911,
+    "events": [
+      [
+        "start",
+        28.739
+      ],
+      [
+        "text",
+        783.911
+      ],
+      [
+        "text",
+        915.391
+      ],
+      [
+        "text",
+        1128.675
+      ],
+      [
+        "text",
+        1143.559
+      ],
+      [
+        "finish",
+        1166.148
+      ]
+    ],
+    "request_id": "9a47a40bde21475ca2f9679f2b32ceec",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1166.277
+  },
+  {
+    "question": "Могу ли я подключить единый вход SAML на Team?",
+    "start": 25540.8364054,
+    "text": "Нет, единый вход SAML недоступен для плана Team. Доступен только для плана Business. Вход по электронной почте предусмотрен для Starter и Team.\nИсточники - [sso v1]",
+    "ttft_ms": 1471.166,
+    "events": [
+      [
+        "start",
+        29.546
+      ],
+      [
+        "text",
+        1471.166
+      ],
+      [
+        "text",
+        1573.949
+      ],
+      [
+        "text",
+        1718.286
+      ],
+      [
+        "text",
+        1729.01
+      ],
+      [
+        "finish",
+        1751.216
+      ]
+    ],
+    "request_id": "9cab797a1e2840a5818efc1555386d8b",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 1751.341
+  }
+]

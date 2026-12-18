@@ -1,0 +1,101 @@
+{
+  "nimbus/engine.py": [
+    {
+      "start": 38,
+      "end": 39,
+      "was": []
+    },
+    {
+      "start": 42,
+      "end": 43,
+      "was": [
+        "    r\"(?:создать|подготовить|составить|оформить|завести|открыть|отправить|оставить))\"\n"
+      ]
+    },
+    {
+      "start": 169,
+      "end": 170,
+      "was": [
+        "    if dynamic and \"тариф\" in q and \"get_account\" not in actions:\n"
+      ]
+    }
+  ],
+  "nimbus/grounding.py": [
+    {
+      "start": 27,
+      "end": 29,
+      "was": []
+    },
+    {
+      "start": 340,
+      "end": 341,
+      "was": [
+        "        if not effect:\n"
+      ]
+    },
+    {
+      "start": 342,
+      "end": 359,
+      "was": [
+        "        for clause in re.split(r\"[,;.!?]\", question.lower()):\n",
+        "            if re.search(r\"\\b(?:не|если|без|ли|возможно|могли)\\b\", clause):\n",
+        "                continue\n",
+        "            completed = re.findall(r\"\\b[а-яё]+л(?:и|а|о)?\\b\", clause)\n",
+        "            if set(terms(effect[1])).intersection(terms(\" \".join(completed))):\n",
+        "                return f\"Возможность {effect[2]} уже утрачена.\"\n"
+      ]
+    },
+    {
+      "start": 360,
+      "end": 404,
+      "was": []
+    },
+    {
+      "start": 408,
+      "end": 410,
+      "was": [
+        "    requested = re.findall(INTERVAL, question, re.IGNORECASE)\n",
+        "    if len(requested) != 1 or not re.fullmatch(INTEGER, requested[0][0]):\n"
+      ]
+    },
+    {
+      "start": 411,
+      "end": 411,
+      "was": [
+        "    elapsed = re.search(r\"\\b(?:назад|прошл[ои]|минул[ои]|истекл[ои])\\b\", question, re.IGNORECASE)\n"
+      ]
+    },
+    {
+      "start": 438,
+      "end": 439,
+      "was": [
+        "            delta = hours(*requested[0]) - hours(limit, unit)\n",
+        "            if elapsed:\n",
+        "                if not delta:\n",
+        "                    return None\n",
+        "                verdict = \"Срок истёк\" if delta > 0 else \"Сам срок ещё не истёк\"\n",
+        "            else:\n",
+        "                verdict = \"Срок превышает максимум\" if delta > 0 else \"Срок укладывается в максимум\"\n"
+      ]
+    },
+    {
+      "start": 440,
+      "end": 441,
+      "was": [
+        "            line = f\"{header} \u2014 {limit} {unit}. {verdict} ({' '.join(requested[0])}).\"\n"
+      ]
+    }
+  ],
+  "tests/test_grounding_rules.py": [
+    {
+      "start": 191,
+      "end": 248,
+      "was": []
+    },
+    {
+      "start": 325,
+      "end": 364,
+      "was": []
+    }
+  ]
+}

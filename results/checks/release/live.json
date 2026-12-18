@@ -1,0 +1,96 @@
+{
+  "baseline": {
+    "versions": {
+      "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+      "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+      "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+      "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+      "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+      "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2",
+      "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+      "profile": "baseline",
+      "model": "q3-4-q5"
+    },
+    "prior_requests": {
+      "2bdbfedc2ea74203b6c72828b61a9931": "completed",
+      "6caf48163dd5457eaad4fbcca9adffb5": "completed",
+      "b4661a9b1dce43b8bef78cb86c1682c3": "completed",
+      "75f5a44580b94e9aac4f297dd665d52d": "completed",
+      "3fe658fc716246b48b04f7cd5d3cfa48": "completed",
+      "c3446ea28f7648bfa69817d46f8db527": "completed"
+    },
+    "memory": {
+      "key": "client_os",
+      "value": "инструкции для Linux",
+      "version": 1
+    },
+    "disconnect": {
+      "id": "9da796c402ec4e8487cc5c642cbccb2d",
+      "state": "cancelled",
+      "trace": {
+        "user": "alice",
+        "queue": 0,
+        "state": "cancelled",
+        "tools": [],
+        "answer": "",
+        "dialog": "7633b5fa38a049a8b6627859149dd011",
+        "errors": [],
+        "memory": [],
+        "sources": [],
+        "ttft_ms": null,
+        "queue_ms": 0.028,
+        "trace_id": "9da796c402ec4e8487cc5c642cbccb2d",
+        "versions": {
+          "code": "2659c534c53188b36fce5ac07b16a6d6b8f24f4ab6ae0036f5722a3e874f7ef0",
+          "model": "q3-4-q5",
+          "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+          "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+          "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+          "profile": "baseline",
+          "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+          "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+          "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+        },
+        "history_ms": 134.343,
+        "request_id": "9da796c402ec4e8487cc5c642cbccb2d",
+        "duration_ms": 173.705,
+        "generations": [
+          {
+            "phase": "planner",
+            "duration_ms": 7.562,
+            "first_token_ms": null
+          }
+        ],
+        "transitions": [
+          "running",
+          "cancelled"
+        ],
+        "history_count": 0,
+        "filtered_sentences": 0
+      }
+    },
+    "messages_cancelled": 0,
+    "next_request": {
+      "text": "У нас тариф - Team.",
+      "ttft_ms": 1192.497,
+      "events": [
+        [
+          "start",
+          23.297
+        ],
+        [
+          "text",
+          1192.497
+        ],
+        [
+          "finish",
+          1240.677
+        ]
+      ],
+      "request_id": "dad17cda5c264b88bf070833121bd3b6",
+      "state": "completed",
+      "ticket_id": null,
+      "duration_ms": 1240.78
+    }
+  }
+}

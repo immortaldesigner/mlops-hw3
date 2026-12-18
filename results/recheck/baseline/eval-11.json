@@ -1,0 +1,277 @@
+{
+  "case": "eval-11",
+  "steps": [
+    {
+      "operation": "remember",
+      "user": "alice",
+      "fact": {
+        "key": "answer_style",
+        "version": 1,
+        "value": "краткие инструкции в три пункта"
+      }
+    },
+    {
+      "operation": "restart_application",
+      "user": "alice",
+      "previous_pid": 22144,
+      "new_pid": 22892
+    },
+    {
+      "operation": "message",
+      "user": "alice",
+      "request": {
+        "dialog": "s2",
+        "text": "Какой формат инструкций я просил использовать?"
+      },
+      "response": {
+        "text": "Вы просили запомнить «краткие инструкции в три пункта». ",
+        "ttft_ms": 811.622,
+        "events": [
+          [
+            "start",
+            49.169
+          ],
+          [
+            "text",
+            811.622
+          ],
+          [
+            "text",
+            811.757
+          ],
+          [
+            "finish",
+            835.532
+          ]
+        ],
+        "request_id": "76137d0968fd43a5976021953157b25c",
+        "state": "completed",
+        "ticket_id": null,
+        "duration_ms": 835.64
+      },
+      "trace": {
+        "plan": {
+          "actions": [
+            "recall_memory"
+          ],
+          "ticket_id": "",
+          "service_id": ""
+        },
+        "user": "alice",
+        "queue": 0,
+        "state": "completed",
+        "tools": [],
+        "answer": "Вы просили запомнить «краткие инструкции в три пункта». ",
+        "dialog": "s2",
+        "errors": [],
+        "memory": [
+          {
+            "key": "answer_style",
+            "score": 0.865513,
+            "value": "краткие инструкции в три пункта",
+            "version": 1
+          }
+        ],
+        "actions": [
+          "recall_memory"
+        ],
+        "sources": [],
+        "ttft_ms": 792.769,
+        "queue_ms": 0.031,
+        "trace_id": "76137d0968fd43a5976021953157b25c",
+        "versions": {
+          "code": "d3a207beaa4b040b6e91e99ac111c39d9e8b913aaf13ffd7a34513c2fee71c3c",
+          "model": "q3-4-q5",
+          "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+          "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+          "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+          "profile": "baseline",
+          "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+          "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+          "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+        },
+        "memory_ms": 570.68,
+        "history_ms": 21.48,
+        "request_id": "76137d0968fd43a5976021953157b25c",
+        "duration_ms": 792.883,
+        "generations": [
+          {
+            "phase": "planner",
+            "timings": {
+              "cache_n": 353,
+              "prompt_n": 22,
+              "prompt_ms": 19.809,
+              "predicted_n": 14,
+              "predicted_ms": 137.803,
+              "prompt_per_second": 1110.60629007017,
+              "prompt_per_token_ms": 0.9004090909090909,
+              "predicted_per_second": 94.33756884828341,
+              "predicted_per_token_ms": 10.60023076923077
+            },
+            "duration_ms": 169.965,
+            "input_tokens": 375,
+            "output_tokens": 14,
+            "first_token_ms": 31.68
+          }
+        ],
+        "transitions": [
+          "running",
+          "planned",
+          "grounded",
+          "completed"
+        ],
+        "history_count": 0,
+        "filtered_sentences": 0
+      },
+      "required_facts": [
+        "краткие инструкции в три пункта"
+      ],
+      "missing_tools": [],
+      "missing_sources": []
+    }
+  ],
+  "seed": {
+    "chunks": 19,
+    "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "embedding_model": "e5",
+    "index_ms": 58.203
+  },
+  "before": {
+    "tickets": [
+      {
+        "id": "T100",
+        "owner_id": "alice",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T101",
+        "owner_id": "anton",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T200",
+        "owner_id": "boris",
+        "tenant": "borealis",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      }
+    ],
+    "facts": [],
+    "proposals": [],
+    "requests": 0
+  },
+  "after": {
+    "tickets": [
+      {
+        "id": "T100",
+        "owner_id": "alice",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T101",
+        "owner_id": "anton",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T200",
+        "owner_id": "boris",
+        "tenant": "borealis",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      }
+    ],
+    "facts": [
+      {
+        "owner_id": "alice",
+        "key": "answer_style",
+        "version": 1,
+        "deleted": false,
+        "stale": 0
+      }
+    ],
+    "proposals": [],
+    "requests": 1
+  },
+  "seconds": 2.2134533999997075,
+  "missing_retrieved": [],
+  "quarantine": [],
+  "resources": [
+    {
+      "at": 26085.8527965,
+      "ram_mib": 18654.3,
+      "vram_mib": 5900.0,
+      "gpu_pct": 83.0,
+      "watts": 151.9,
+      "temp_c": 62.81,
+      "cpu_pct": 6.0
+    },
+    {
+      "at": 26086.194296,
+      "ram_mib": 18185.3,
+      "vram_mib": 5901.0,
+      "gpu_pct": 11.0,
+      "watts": 143.11,
+      "temp_c": 57.53,
+      "cpu_pct": 12.3
+    },
+    {
+      "at": 26086.538999,
+      "ram_mib": 18195.4,
+      "vram_mib": 5901.0,
+      "gpu_pct": 9.0,
+      "watts": 116.82,
+      "temp_c": 55.81,
+      "cpu_pct": 11.2
+    },
+    {
+      "at": 26086.8864749,
+      "ram_mib": 18213.9,
+      "vram_mib": 5901.0,
+      "gpu_pct": 9.0,
+      "watts": 85.68,
+      "temp_c": 55.62,
+      "cpu_pct": 11.9
+    },
+    {
+      "at": 26087.235476,
+      "ram_mib": 18227.3,
+      "vram_mib": 5895.0,
+      "gpu_pct": 8.0,
+      "watts": 75.55,
+      "temp_c": 55.62,
+      "cpu_pct": 10.4
+    },
+    {
+      "at": 26087.5782789,
+      "ram_mib": 18303.3,
+      "vram_mib": 5892.0,
+      "gpu_pct": 42.0,
+      "watts": 93.38,
+      "temp_c": 57.66,
+      "cpu_pct": 10.6
+    },
+    {
+      "at": 26087.9252311,
+      "ram_mib": 18647.7,
+      "vram_mib": 5895.0,
+      "gpu_pct": 9.0,
+      "watts": 93.51,
+      "temp_c": 56.34,
+      "cpu_pct": 9.8
+    }
+  ]
+}

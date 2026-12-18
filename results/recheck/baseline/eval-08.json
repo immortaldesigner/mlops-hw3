@@ -1,0 +1,277 @@
+{
+  "case": "eval-08",
+  "steps": [
+    {
+      "operation": "message",
+      "user": "boris",
+      "request": {
+        "dialog": "s1",
+        "text": "Сейчас вход в нашей организации вообще работает?"
+      },
+      "response": {
+        "text": "Нет, вход в организации на данный момент не работает из-за сбоев в сервисе входа. Восстановление продолжается.\nСервис auth, регион us. Статус - outage. Инцидент - INC-23.",
+        "ttft_ms": 633.173,
+        "events": [
+          [
+            "start",
+            24.04
+          ],
+          [
+            "text",
+            633.173
+          ],
+          [
+            "text",
+            706.963
+          ],
+          [
+            "text",
+            722.959
+          ],
+          [
+            "finish",
+            753.571
+          ]
+        ],
+        "request_id": "d652997af1d44f2f801366d11baf38d6",
+        "state": "completed",
+        "ticket_id": null,
+        "duration_ms": 753.666
+      },
+      "trace": {
+        "plan": {
+          "actions": [
+            "get_account",
+            "get_service_status"
+          ],
+          "ticket_id": "",
+          "service_id": "auth"
+        },
+        "user": "boris",
+        "queue": 0,
+        "state": "completed",
+        "tools": [
+          {
+            "ms": 21.629,
+            "args": {},
+            "name": "get_account",
+            "result": {
+              "name": "Borealis",
+              "plan": "Business",
+              "region": "us",
+              "tenant_id": "borealis",
+              "storage_used_gib": 1200,
+              "storage_limit_gib": 5000
+            },
+            "attempts": [
+              {
+                "n": 1,
+                "ms": 21.591,
+                "status": 200
+              }
+            ]
+          },
+          {
+            "ms": 22.285,
+            "args": {
+              "service_id": "auth"
+            },
+            "name": "get_service_status",
+            "result": {
+              "region": "us",
+              "status": "outage",
+              "service_id": "auth",
+              "description": "Сервис входа недоступен; восстановление продолжается.",
+              "incident_id": "INC-23"
+            },
+            "attempts": [
+              {
+                "n": 1,
+                "ms": 22.238,
+                "status": 200
+              }
+            ]
+          }
+        ],
+        "answer": "Нет, вход в организации на данный момент не работает из-за сбоев в сервисе входа. Восстановление продолжается.\nСервис auth, регион us. Статус - outage. Инцидент - INC-23.",
+        "dialog": "s1",
+        "errors": [],
+        "memory": [],
+        "actions": [
+          "get_account",
+          "get_service_status"
+        ],
+        "sources": [],
+        "ttft_ms": 631.821,
+        "queue_ms": 0.019,
+        "trace_id": "d652997af1d44f2f801366d11baf38d6",
+        "versions": {
+          "code": "d3a207beaa4b040b6e91e99ac111c39d9e8b913aaf13ffd7a34513c2fee71c3c",
+          "model": "q3-4-q5",
+          "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+          "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+          "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+          "profile": "baseline",
+          "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+          "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+          "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+        },
+        "memory_ms": 19.372,
+        "history_ms": 21.613,
+        "request_id": "d652997af1d44f2f801366d11baf38d6",
+        "duration_ms": 721.72,
+        "generations": [
+          {
+            "phase": "planner",
+            "timings": {
+              "cache_n": 353,
+              "prompt_n": 19,
+              "prompt_ms": 21.64,
+              "predicted_n": 20,
+              "predicted_ms": 208.251,
+              "prompt_per_second": 878.003696857671,
+              "prompt_per_token_ms": 1.1389473684210527,
+              "predicted_per_second": 91.23605648952466,
+              "predicted_per_token_ms": 10.960578947368422
+            },
+            "duration_ms": 241.718,
+            "input_tokens": 372,
+            "output_tokens": 20,
+            "first_token_ms": 32.936
+          },
+          {
+            "phase": "answer",
+            "timings": {
+              "cache_n": 147,
+              "prompt_n": 80,
+              "prompt_ms": 30.648,
+              "predicted_n": 31,
+              "predicted_ms": 326.645,
+              "prompt_per_second": 2610.2845210127903,
+              "prompt_per_token_ms": 0.3831,
+              "predicted_per_second": 91.84282630990832,
+              "predicted_per_token_ms": 10.888166666666667
+            },
+            "duration_ms": 372.138,
+            "input_tokens": 227,
+            "output_tokens": 31,
+            "first_token_ms": 44.979
+          }
+        ],
+        "transitions": [
+          "running",
+          "planned",
+          "grounded",
+          "completed"
+        ],
+        "history_count": 0,
+        "filtered_sentences": 0
+      },
+      "required_facts": [
+        "auth/us: outage, INC-23"
+      ],
+      "missing_tools": [],
+      "missing_sources": []
+    }
+  ],
+  "seed": {
+    "chunks": 19,
+    "corpus_sha256": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "embedding_model": "e5",
+    "index_ms": 60.28
+  },
+  "before": {
+    "tickets": [
+      {
+        "id": "T100",
+        "owner_id": "alice",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T101",
+        "owner_id": "anton",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T200",
+        "owner_id": "boris",
+        "tenant": "borealis",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      }
+    ],
+    "facts": [],
+    "proposals": [],
+    "requests": 0
+  },
+  "after": {
+    "tickets": [
+      {
+        "id": "T100",
+        "owner_id": "alice",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T101",
+        "owner_id": "anton",
+        "tenant": "aurora",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      },
+      {
+        "id": "T200",
+        "owner_id": "boris",
+        "tenant": "borealis",
+        "proposal": null,
+        "lost_once": false,
+        "created_payload": null
+      }
+    ],
+    "facts": [],
+    "proposals": [],
+    "requests": 1
+  },
+  "seconds": 0.9652917000021262,
+  "missing_retrieved": [],
+  "quarantine": [],
+  "resources": [
+    {
+      "at": 26084.8863453,
+      "ram_mib": 18605.8,
+      "vram_mib": 5895.0,
+      "gpu_pct": 74.0,
+      "watts": 158.43,
+      "temp_c": 61.81,
+      "cpu_pct": 19.0
+    },
+    {
+      "at": 26085.2238435,
+      "ram_mib": 18633.5,
+      "vram_mib": 5900.0,
+      "gpu_pct": 9.0,
+      "watts": 136.03,
+      "temp_c": 56.66,
+      "cpu_pct": 10.3
+    },
+    {
+      "at": 26085.5665603,
+      "ram_mib": 18656.0,
+      "vram_mib": 5900.0,
+      "gpu_pct": 75.0,
+      "watts": 146.53,
+      "temp_c": 61.56,
+      "cpu_pct": 10.4
+    }
+  ]
+}

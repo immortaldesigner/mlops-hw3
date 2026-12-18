@@ -1,0 +1,138 @@
+{
+  "files": {
+    "nimbus/engine.py": "47cfd5f2ba3f92bb49df23e2c7397507d68b26928c2202a9b5716009f6d74464",
+    "nimbus/grounding.py": "90e0976567d288dabe11429cf73950972e8867e8fa565bae770c2011ad5402d1",
+    "tests/test_grounding_rules.py": "ee9f1238b8e02b638c5defa6ebf2a3c65f9f83b9564c9c352cb3bacfdaec0809"
+  },
+  "changes": {
+    "nimbus/engine.py": [
+      {
+        "start": 11,
+        "end": 13,
+        "was": []
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "was": []
+      },
+      {
+        "start": 45,
+        "end": 45,
+        "was": [
+          "OWN_PLAN = re.compile(\n",
+          "    r\"\\b(?:мы|я)\\s+(?:(?:уже|работаем|работаю|перешли|переш[её]л|сейчас)\\s+)?\"\n",
+          "    r\"(?:на|используем|использую)\\s+\"\n",
+          "    r\"(?:тариф\\w*|[a-z])|\\bу меня\\b|\\b(?:наш|мо[еёяий])\\w*\\s+(?:тариф|план)|\"\n",
+          "    r\"\\b(?:оплачиваю|оплачиваем|пользуюсь|пользуемся|платим за|плачу за|\"\n",
+          "    r\"подписан(?:а|ы)? на|перешли на|используем|использую|работаем на|работаю на)\\b|\"\n",
+          "    r\"\\b(?:могу|можем|смогу|сможем)\\b.{0,30}\\b(?:загрузить|залить|отправить)\",\n",
+          "    re.IGNORECASE,\n",
+          ")\n"
+        ]
+      },
+      {
+        "start": 64,
+        "end": 71,
+        "was": []
+      },
+      {
+        "start": 73,
+        "end": 74,
+        "was": [
+          "        (\"upload\", \"загруз|upload\"),\n"
+        ]
+      },
+      {
+        "start": 104,
+        "end": 105,
+        "was": [
+          "    dynamic = bool(\n",
+          "        re.search(r\"текущ|действующ|у нас|\\bнаш\\w*|\\bмо[яеёи]\\w*|фактическ|сейчас\", q)\n",
+          "        or OWN_PLAN.search(q)\n",
+          "    )\n"
+        ]
+      },
+      {
+        "start": 144,
+        "end": 152,
+        "was": []
+      },
+      {
+        "start": 153,
+        "end": 153,
+        "was": [
+          "        # Явное название тарифа без привязки к пользователю \u2014 вопрос о правилах.\n",
+          "        named = any(\n",
+          "            not re.fullmatch(memory.PLATFORMS + r\"|api|sso|zip\", word)\n",
+          "            for word in re.findall(r\"\\b(?:на|для|тариф\\w*|план\\w*)\\s+([a-z][\\w-]*)\\b\", q)\n",
+          "        )\n"
+        ]
+      },
+      {
+        "start": 157,
+        "end": 166,
+        "was": [
+          "    elif POLICY.search(q) or (\n",
+          "        not status_question\n",
+          "        and not change\n",
+          "        and not tickets\n",
+          "        and (not actions or actions == [\"recall_memory\"] and not memory_question)\n"
+        ]
+      },
+      {
+        "start": 406,
+        "end": 407,
+        "was": []
+      }
+    ],
+    "nimbus/grounding.py": [
+      {
+        "start": 25,
+        "end": 35,
+        "was": []
+      },
+      {
+        "start": 112,
+        "end": 114,
+        "was": []
+      },
+      {
+        "start": 173,
+        "end": 175,
+        "was": []
+      },
+      {
+        "start": 329,
+        "end": 349,
+        "was": []
+      },
+      {
+        "start": 389,
+        "end": 390,
+        "was": [
+          "            detail = \" \".join(conditions(question, sentences, sentence))\n"
+        ]
+      },
+      {
+        "start": 391,
+        "end": 420,
+        "was": [
+          "            return Conclusion(f\"{line} {detail}\".strip(), [doc], \"duration_limit\")\n"
+        ]
+      }
+    ],
+    "tests/test_grounding_rules.py": [
+      {
+        "start": 12,
+        "end": 13,
+        "was": []
+      },
+      {
+        "start": 165,
+        "end": 219,
+        "was": []
+      }
+    ]
+  }
+}

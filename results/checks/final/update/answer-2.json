@@ -1,0 +1,175 @@
+{
+  "question": "Сколько страниц допускает печать буклетов?",
+  "fixture_sha256": "ea9fa9fa4acb5116d2cfd82b9cd8c059ad1a4c3405e7c5621ee8e3102ed55c47",
+  "first": {
+    "chunks": 1,
+    "corpus_sha256": "ea9fa9fa4acb5116d2cfd82b9cd8c059ad1a4c3405e7c5621ee8e3102ed55c47",
+    "embedding_model": "e5",
+    "index_ms": 7.46
+  },
+  "repeated": {
+    "chunks": 1,
+    "corpus_sha256": "ea9fa9fa4acb5116d2cfd82b9cd8c059ad1a4c3405e7c5621ee8e3102ed55c47",
+    "embedding_model": "e5",
+    "index_ms": 4.959
+  },
+  "chunks": [
+    {
+      "document_id": "qa_print",
+      "version": 2,
+      "body": "Печать буклетов ограничена 318 страницами.",
+      "corpus_sha256": "ea9fa9fa4acb5116d2cfd82b9cd8c059ad1a4c3405e7c5621ee8e3102ed55c47"
+    }
+  ],
+  "response": {
+    "text": "Допускается печать до 318 страниц буклетов.\nИсточники - [qa_print v2]",
+    "ttft_ms": 565.33,
+    "events": [
+      [
+        "start",
+        24.141
+      ],
+      [
+        "text",
+        565.33
+      ],
+      [
+        "text",
+        578.997
+      ],
+      [
+        "finish",
+        611.768
+      ]
+    ],
+    "request_id": "3f3a1183c46f46a694870975e08c8e68",
+    "state": "completed",
+    "ticket_id": null,
+    "duration_ms": 611.898
+  },
+  "trace": {
+    "plan": {
+      "actions": [
+        "search_knowledge"
+      ],
+      "ticket_id": "",
+      "service_id": ""
+    },
+    "user": "alice",
+    "queue": 0,
+    "state": "completed",
+    "tools": [
+      {
+        "ms": 24.677,
+        "args": {
+          "query": "Сколько страниц допускает печать буклетов?"
+        },
+        "name": "search_knowledge",
+        "result": {
+          "ranked": [
+            {
+              "bm25": 1.0788077716941782,
+              "rank": 1,
+              "dense": 0.8858745694160461,
+              "score": 0.8858745694160461,
+              "action": "context",
+              "version": 2,
+              "chunk_id": "qa_print:2:0",
+              "document_id": "qa_print"
+            }
+          ],
+          "blocked": [],
+          "documents": [
+            {
+              "text": "Печать буклетов ограничена 318 страницами.",
+              "score": 0.8858745694160461,
+              "title": "Печать буклетов",
+              "version": 2,
+              "chunk_id": "qa_print:2:0",
+              "document_id": "qa_print"
+            }
+          ],
+          "ranking_ms": 0.11470000026747584,
+          "embedding_ms": 3.38230000124895,
+          "retrieval_ms": 5.394700001488673,
+          "corpus_sha256": "ea9fa9fa4acb5116d2cfd82b9cd8c059ad1a4c3405e7c5621ee8e3102ed55c47"
+        },
+        "attempts": []
+      }
+    ],
+    "answer": "Допускается печать до 318 страниц буклетов.\nИсточники - [qa_print v2]",
+    "dialog": "print2",
+    "errors": [],
+    "memory": [],
+    "actions": [
+      "search_knowledge"
+    ],
+    "sources": [
+      "qa_print v2"
+    ],
+    "ttft_ms": 564.262,
+    "queue_ms": 0.03,
+    "trace_id": "3f3a1183c46f46a694870975e08c8e68",
+    "versions": {
+      "code": "3cb27f08740726c9c39fe721f67b7c40f0169a8364bbfe6318067d82850aa766",
+      "model": "q3-4-q5",
+      "tools": "12ed43f79bdc3b83c914118051ade5f80bcb2a60011fdb64b07684913631e40e",
+      "config": "502cb0c9c355c64e6727004024d9015b55c83a98e70769d975c4687ccd997e99",
+      "corpus": "0d9fdd43c69c399c453edc6afd65f0d3b30c8913ad765f0665b0c59e26a6116c",
+      "profile": "baseline",
+      "prompts": "1741fa6dd1ce693eeea552c8b228928123679c09401ac181472a54a2b7064d11",
+      "settings": "2c25d8d7527f560913bf2a5a2a504caff310e8ff2c163f0a256e1cec5ac6a366",
+      "dependencies": "8cfcfbd157b7327586c79e713bd47c0fbf959232316b069561e1387c67b917d2"
+    },
+    "memory_ms": 23.928,
+    "history_ms": 24.597,
+    "request_id": "3f3a1183c46f46a694870975e08c8e68",
+    "duration_ms": 578.033,
+    "generations": [
+      {
+        "phase": "planner",
+        "timings": {
+          "cache_n": 376,
+          "prompt_n": 1,
+          "prompt_ms": 16.072,
+          "predicted_n": 15,
+          "predicted_ms": 190.546,
+          "prompt_per_second": 62.2200099552016,
+          "prompt_per_token_ms": 16.072,
+          "predicted_per_second": 73.47307211906836,
+          "predicted_per_token_ms": 13.61042857142857
+        },
+        "duration_ms": 219.808,
+        "input_tokens": 377,
+        "output_tokens": 15,
+        "first_token_ms": 28.167
+      },
+      {
+        "phase": "answer",
+        "timings": {
+          "cache_n": 107,
+          "prompt_n": 47,
+          "prompt_ms": 29.015,
+          "predicted_n": 18,
+          "predicted_ms": 227.766,
+          "prompt_per_second": 1619.8518007926937,
+          "prompt_per_token_ms": 0.6173404255319149,
+          "predicted_per_second": 74.63800567248843,
+          "predicted_per_token_ms": 13.398
+        },
+        "duration_ms": 261.599,
+        "input_tokens": 154,
+        "output_tokens": 18,
+        "first_token_ms": 32.825
+      }
+    ],
+    "transitions": [
+      "running",
+      "planned",
+      "grounded",
+      "completed"
+    ],
+    "history_count": 0,
+    "filtered_sentences": 0
+  }
+}
